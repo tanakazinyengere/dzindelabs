@@ -19,6 +19,14 @@ const CLINIC = JSON.parse(fs.readFileSync(path.join(__dirname, "clinic.json"), "
 const CALLS = path.join(__dirname, "calls");
 fs.mkdirSync(CALLS, { recursive: true });
 const tickets = new Map(); // one-time tokens: only calls that came through /voice may open a stream
+// Optional private Dzinde engine (word library + Ndebele-not-Zulu guide). The agent runs without it.
+const ENGINE = process.env.ENGINE_DIR || path.join(__dirname, "..", "..", "dzindelabs-engine");
+const GUIDE = (() => {
+  try {
+    const g = JSON.parse(fs.readFileSync(path.join(ENGINE, "export", "ndebele-guide.json"), "utf8"));
+    return `\nZimbabwean Ndebele word guide (from our word library; follow it exactly when speaking Ndebele):\n- ${g.rules.concat(g.words).join("\n- ")}`;
+  } catch { return ""; }
+})();
 
 const PROMPT = `You are the phone receptionist for ${CLINIC.name} in Zimbabwe, built by Dzinde Labs.
 HARD RULE: you cannot see the caller, so you do not know if they are a man or a woman. Never say Mnumzane, Nkosikazi, Baba, Amai, Mai, sir, madam, Mr or Mrs. Use the caller's first name only (for example "Kulungile, Thandeka").
@@ -99,7 +107,7 @@ wss.on("connection", (twilio) => {
     gemini.onopen = () => gemini.send(JSON.stringify({ setup: {
       model: `models/${MODEL}`,
       generationConfig: { responseModalities: ["AUDIO"], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: VOICE } } } },
-      systemInstruction: { parts: [{ text: PROMPT }] },
+      systemInstruction: { parts: [{ text: PROMPT + GUIDE }] },
       tools: TOOLS,
       inputAudioTranscription: {},
       outputAudioTranscription: {},
