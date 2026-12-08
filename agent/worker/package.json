@@ -1,0 +1,13 @@
+{
+  "name": "dzindelabs-worker",
+  "private": true,
+  "description": "Dzinde Labs clinic phone agent hosted on Cloudflare Workers (same prompt, tools and audio code as ../server.cjs)",
+  "scripts": {
+    "guide": "node build-guide.cjs",
+    "deploy": "node build-guide.cjs && wrangler deploy"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^4.171.1"
+  }
+}

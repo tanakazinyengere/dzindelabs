@@ -1,0 +1,13 @@
+// Hosted Dzinde Labs phone agent on Cloudflare Workers (free plan). Each call runs in its own Durable Object, which
+// holds the Twilio Media Stream and the Gemini Live socket for the length of the call.
+// Secrets (wrangler secret put): GEMINI_API_KEY, and TWILIO_AUTH_TOKEN to reject /voice requests not signed by Twilio.
+{
+  "name": "dzindelabs",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "vars": { "LIVE_MODEL": "gemini-3.8-live", "VOICE": "Kore" },
+  "durable_objects": { "bindings": [{ "name": "CALL", "class_name": "Call" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Call"] }],
+  "observability": { "enabled": true }
+}

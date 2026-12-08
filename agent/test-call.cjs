@@ -43,16 +43,19 @@ async function callerAudio() {
   let ok = true;
   const check = (name, pass) => { ok = ok && pass; console.log(pass ? "ok  " : "FAIL", name); };
   const caller = pcmToMuLaw(down3(int16FromBytes(await callerAudio())));
-  const server = spawn("node", ["server.cjs"], { cwd: __dirname, stdio: "ignore", env: { ...process.env, PORT: "8792", TWILIO_AUTH_TOKEN: "" } });
+  // AGENT_URL=https://<host> tests a hosted agent instead of starting server.cjs here (its transcript is in the host's logs).
+  const remote = process.env.AGENT_URL;
+  const base = remote || "http://127.0.0.1:8792";
+  const server = remote ? null : spawn("node", ["server.cjs"], { cwd: __dirname, stdio: "ignore", env: { ...process.env, PORT: "8792", TWILIO_AUTH_TOKEN: "" } });
   const said = [];
   const callSid = "CAtest" + Date.now();
   try {
-    for (let i = 0; i < 20; i++) { try { if ((await fetch("http://127.0.0.1:8792/health")).ok) break; } catch {} await sleep(300); }
-    const twiml = await (await fetch("http://127.0.0.1:8792/voice", { method: "POST", headers: { host: "127.0.0.1:8792" } })).text();
-    const ticket = (twiml.match(/name="ticket" value="([0-9a-f]+)"/) || [])[1];
+    for (let i = 0; i < 20; i++) { try { if ((await fetch(base + "/health")).ok) break; } catch {} await sleep(300); }
+    const twiml = await (await fetch(base + "/voice", { method: "POST", headers: { "content-type": "application/x-www-form-urlencoded" }, body: `CallSid=${callSid}` })).text();
+    const ticket = (twiml.match(/name="ticket" value="([0-9a-f.]+)"/) || [])[1];
     check("TwiML opens a media stream with a one-time ticket", /<Connect><Stream url="wss:\/\/[^"]+\/media">/.test(twiml) && !!ticket);
 
-    const ws = new WebSocket("ws://127.0.0.1:8792/media");
+    const ws = new WebSocket(base.replace(/^http/, "ws") + "/media");
     await new Promise((r) => ws.on("open", r));
     let lastAudio = 0, cleared = 0;
     ws.on("message", (raw) => {
@@ -77,14 +80,14 @@ async function callerAudio() {
     ws.close();
     await sleep(500);
   } catch (e) { ok = false; console.log("FAIL", e.message); }
-  finally { server.kill(); }
+  finally { server?.kill(); }
 
   const pcm = muLawToPcm(Buffer.concat(said));
   fs.writeFileSync(path.join(OUT, `test-call-${lang}.wav`), wav(bytesFromInt16(pcm), 8000));
   const tf = path.join(__dirname, "calls", `${callSid}.jsonl`);
   const lines = fs.existsSync(tf) ? fs.readFileSync(tf, "utf8").trim().split("\n").map(JSON.parse) : [];
   for (const l of lines) console.log(`  ${l.who.padEnd(7)} ${l.text}`);
-  check("transcript has both sides", lines.some((l) => l.who === "caller") && lines.some((l) => l.who === "agent"));
+  if (!remote) check("transcript has both sides", lines.some((l) => l.who === "caller") && lines.some((l) => l.who === "agent"));
   console.log(`${(pcm.length / 8000).toFixed(1)}s of agent audio -> out/test-call-${lang}.wav`);
   console.log(ok ? "call works" : "call has problems");
   process.exit(ok ? 0 : 1);

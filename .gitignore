@@ -22,3 +22,7 @@ research/*/text/
 # Dzinde engine data (private moat): derived word lists stay out of the public repo
 research/ndebele/lexicon.tsv
 research/ndebele/zulu-markers.json
+
+# Hosted agent: word guide copied from the private engine at deploy time
+agent/worker/src/guide.json
+.wrangler/
