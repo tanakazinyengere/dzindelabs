@@ -6,7 +6,21 @@ const path = require("path");
 const ROOT = path.join(__dirname, "public");
 const REC = path.join(__dirname, "recordings");
 fs.mkdirSync(REC, { recursive: true });
-const TYPES = { ".html": "text/html; charset=utf-8", ".json": "application/json", ".js": "text/javascript" };
+const TYPES = { ".html": "text/html; charset=utf-8", ".json": "application/json", ".js": "text/javascript", ".wav": "audio/wav" };
+// Translator chat: forwarded to the private Dzinde engine (python -m dzinde.review). Optional: without it the
+// recorder still works and the chat says the engine is offline.
+const ENGINE = new URL(process.env.ENGINE_URL || "http://127.0.0.1:8799");
+const ENGINE_ROUTES = { "/api/translate": "/translate", "/api/translate/feedback": "/feedback", "/api/say": "/say" };
+function toEngine(route, body, res) {
+  const req = http.request({ host: ENGINE.hostname, port: ENGINE.port, path: route, method: "POST", timeout: 180000,
+    headers: { "content-type": "application/json", "content-length": body.length } }, (r) => {
+    res.writeHead(r.statusCode, { "content-type": r.headers["content-type"] || "application/json" });
+    r.pipe(res);
+  });
+  req.on("timeout", () => req.destroy(new Error("timeout")));
+  req.on("error", () => { if (!res.headersSent) json(res, 503, { error: "The Dzinde engine is offline. Start it with: python -m dzinde.review" }); });
+  req.end(body);
+}
 const SAFE = /^[A-Za-z0-9_-]{1,64}$/;
 const json = (res, status, body) => { res.writeHead(status, { "content-type": "application/json" }); res.end(JSON.stringify(body)); };
 
@@ -34,6 +48,7 @@ http.createServer((req, res) => {
   req.on("data", (c) => chunks.push(c));
   req.on("end", () => {
     const body = Buffer.concat(chunks);
+    if (req.method === "POST" && ENGINE_ROUTES[url.pathname]) return toEngine(ENGINE_ROUTES[url.pathname], body, res);
     if (req.method === "POST" && url.pathname === "/api/speaker") {
       const s = JSON.parse(body.toString() || "{}");
       if (!SAFE.test(s.id || "") || !s.name || !s.consent) return json(res, 400, { error: "missing consent or name" });

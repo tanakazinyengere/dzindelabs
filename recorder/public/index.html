@@ -33,11 +33,40 @@
   .hidden { display:none; }
   .level { height:10px; background:#26342f; border-radius:99px; overflow:hidden; margin-top:10px; }
   .level > div { height:100%; width:0; background:var(--warn); }
+  .tabs { display:flex; gap:6px; background:var(--card); padding:4px; border-radius:14px; margin:14px 0 0; }
+  .tabs button { flex:1 1 0; min-width:0; min-height:44px; background:transparent; color:var(--muted); }
+  .tabs button[aria-selected="true"] { background:#26342f; color:var(--fg); }
+  .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
+  #chat { display:flex; flex-direction:column; gap:10px; margin:16px 0; }
+  .msg { max-width:100%; min-width:0; border-radius:14px; padding:10px 14px; overflow-wrap:anywhere; }
+  .msg.me { align-self:flex-end; background:#26342f; max-width:88%; }
+  .msg.bot { background:var(--card); border:1px solid #2c3a35; }
+  .msg .tag { font-size:.8rem; color:var(--muted); text-transform:uppercase; letter-spacing:.04em; }
+  .msg .tr { font-size:1.3rem; line-height:1.35; margin:2px 0 6px; color:var(--fg); }
+  .msg .sub { font-size:.92rem; color:var(--muted); margin:4px 0; }
+  .msg .sub b { color:var(--fg); font-weight:600; }
+  .msg ul { margin:6px 0 0; padding-left:18px; }
+  .msg li { margin:6px 0; font-size:.95rem; }
+  .msg .ipa { color:var(--muted); font-family:ui-monospace, Consolas, monospace; font-size:.85rem; }
+  .msg details summary { cursor:pointer; color:var(--accent); font-weight:600; min-height:32px; padding-top:4px; }
+  .msg .actions button { flex:1 1 110px; min-height:44px; }
+  .msg .warnbox { color:var(--warn); }
+  .msg.loading { color:var(--muted); }
+  .ask { position:sticky; bottom:8px; margin:0; padding:10px; display:flex; gap:8px; align-items:flex-end; box-shadow:0 -8px 24px #0f1513; }
+  .ask textarea { flex:1 1 auto; min-width:0; min-height:48px; height:48px; font-size:1rem; resize:none; }
+  .ask button { flex:0 0 auto; }
+  .linkbtn { background:none; min-height:44px; padding:0 4px; color:var(--muted); font-weight:400; text-decoration:underline; }
 </style>
 </head>
 <body>
 <main>
   <h1>Help an AI speak Shona and Ndebele properly</h1>
+  <nav class="tabs" role="tablist" aria-label="Mode">
+    <button role="tab" id="tabRec" aria-selected="true" aria-controls="recordView">Record</button>
+    <button role="tab" id="tabTr" aria-selected="false" aria-controls="translator">Translator</button>
+  </nav>
+
+  <div id="recordView" role="tabpanel" aria-labelledby="tabRec">
   <p>Read short clinic sentences aloud in your natural accent. Each one takes about 5 seconds. You can stop any time; everything you keep is saved.</p>
 
   <section id="setup" class="card">
@@ -68,6 +97,7 @@
     </label>
     <p class="muted">Record somewhere quiet, about a hand's length from the phone, and speak the way you would to a patient on the phone.</p>
     <button class="primary" id="start" disabled>Start recording</button>
+    <div class="status" id="setupStatus"></div>
   </section>
 
   <section id="studio" class="card hidden">
@@ -94,11 +124,26 @@
     </div>
     <div class="status" id="status"></div>
   </section>
+  </div>
+
+  <section id="translator" class="hidden" role="tabpanel" aria-labelledby="tabTr">
+    <div class="card">
+      <label for="trLang" style="margin-top:0">Translate English into</label>
+      <select id="trLang"><option value="ndebele">isiNdebele (Zimbabwe)</option><option value="shona">ChiShona</option></select>
+      <p class="muted">Ask how to say any sentence. Mark each answer Right, or type how you would say it: your fixes teach the engine and steer its next answers. <button type="button" class="linkbtn" id="clearChat">Clear chat</button></p>
+    </div>
+    <div id="chat" aria-live="polite"></div>
+    <form id="ask" class="card ask">
+      <label for="question" class="sr">English sentence</label>
+      <textarea id="question" rows="2" maxlength="500" placeholder="e.g. Where does it hurt?"></textarea>
+      <button class="primary" id="send">Translate</button>
+    </form>
+  </section>
 </main>
 <script>
 const $ = (id) => document.getElementById(id);
 const state = { lines: [], i: 0, kept: 0, speaker: null, blob: null, recorder: null, stream: null, startedAt: 0 };
-const say = (msg, kind = "") => { const s = $("status"); s.textContent = msg; s.className = "status " + kind; };
+const say = (msg, kind = "") => { const s = $("studio").classList.contains("hidden") ? $("setupStatus") : $("status"); s.textContent = msg; s.className = "status " + kind; };
 
 function speakerId() {
   let id = localStorage.getItem("speakerId");
@@ -132,6 +177,8 @@ $("start").onclick = async () => {
   state.speaker = { id: speakerId(), name: $("name").value.trim(), region: $("region").value.trim(), gender: $("gender").value, age: $("age").value, consent: new Date().toISOString(), consentText: $("consent").parentElement.textContent.trim() };
   try { await useLanguage($("lang").value); } catch { say("Couldn't reach the server. Check your connection and try again.", "bad"); return; }
   $("setup").classList.add("hidden"); $("studio").classList.remove("hidden");
+  if (tr.pending && tr.pending.lang === state.speaker.lang) { state.lines.splice(state.i, 0, tr.pending.line); show(); say("Added from the translator. Read it aloud, then keep it.", "ok"); }
+  tr.pending = null;
   meter();
 };
 $("switchLang").onchange = async (e) => {
@@ -198,6 +245,106 @@ $("keep").onclick = async () => {
   } catch (e) { say("Not saved (" + e.message + "). Check your connection and press Keep again.", "bad"); }
   finally { $("keep").disabled = false; }
 };
+
+// ---- Translator chat: English -> isiNdebele / ChiShona via the Dzinde engine (api/translate, api/say). ----
+const tr = { history: JSON.parse(localStorage.getItem("trHistory") || "[]"), pending: null };
+const LANG_NAME = { ndebele: "isiNdebele", shona: "ChiShona" };
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const saveHistory = () => localStorage.setItem("trHistory", JSON.stringify(tr.history.slice(-30)));
+const post = (url, body) => fetch(url, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
+const errorOf = async (r) => (await r.json().catch(() => ({}))).error || "HTTP " + r.status;
+const spoken = (e) => e.fix || e.result.translation;
+
+function showTab(which) {
+  const rec = which === "rec";
+  $("tabRec").setAttribute("aria-selected", rec); $("tabTr").setAttribute("aria-selected", !rec);
+  $("recordView").classList.toggle("hidden", !rec); $("translator").classList.toggle("hidden", rec);
+  if (!rec) $("question").focus();
+}
+$("tabRec").onclick = () => showTab("rec");
+$("tabTr").onclick = () => showTab("tr");
+
+function answerHtml(e) {
+  const r = e.result;
+  const fixed = r.auto_fixed.length ? `<div class="sub">Engine swapped Zulu words: ${r.auto_fixed.map((f) => `<b>${esc(f.from)}</b> → <b>${esc(f.to)}</b>`).join(", ")}</div>` : "";
+  const flags = r.flags.length ? `<div class="sub warnbox">Check these words: ${r.flags.map((f) => esc(f.word) + (f.say ? ` (maybe ${esc(f.say)})` : ` (${esc(f.kind)})`)).join(", ")}</div>` : "";
+  const sounds = r.sounds_like ? `<div class="sub">Engine check: reads as ${esc(r.sounds_like)}</div>` : "";
+  const tips = r.pronunciation.length ? `<details open><summary>How to say the hard sounds</summary><ul>${r.pronunciation.map((p) =>
+    `<li><b>${esc(p.say)}</b> <span class="ipa">/${esc(p.ipa)}/</span><br>${p.tips.map(esc).join("<br>")}</li>`).join("")}</ul></details>` : "";
+  const verdict = e.verdict === "right" ? "Saved: you marked this right." : e.verdict === "fix" ? "Saved your fix. The engine will follow it next time." : "";
+  return `<div class="tag">${LANG_NAME[e.lang]}</div>
+    <div class="tr">${esc(spoken(e))}</div>
+    ${e.fix ? `<div class="sub">Engine said: ${esc(r.translation)}</div>` : ""}
+    ${r.gloss ? `<div class="sub"><b>Word by word:</b> ${esc(r.gloss)}</div>` : ""}
+    ${r.note ? `<div class="sub"><b>Note:</b> ${esc(r.note)}</div>` : ""}
+    ${fixed}${flags}${sounds}${tips}
+    <div class="row actions" style="margin-top:10px">
+      <button class="hear" title="Read by an AI voice, which can still get sounds wrong">Hear it</button><button class="ok">Right</button>
+      <button class="fixbtn">Fix</button><button class="recit">Record it</button>
+    </div>
+    <div class="row fixrow hidden" style="margin-top:10px">
+      <input placeholder="How you would say it" value="${esc(e.fix || r.translation)}"><button class="primary savefix" style="flex:0 0 auto">Save fix</button>
+    </div>
+    <div class="status ${verdict ? "ok" : ""}">${verdict}</div>`;
+}
+
+function renderEntry(e) {
+  const wrap = document.createElement("div");
+  wrap.style.cssText = "display:flex;flex-direction:column;gap:10px;min-width:0";
+  const bot = e.result ? answerHtml(e) : e.error ? `<div class="status bad">Couldn't translate: ${esc(e.error)}</div>` : "Translating…";
+  wrap.innerHTML = `<div class="msg me">${esc(e.english)}</div><div class="msg bot ${e.result || e.error ? "" : "loading"}">${bot}</div>`;
+  if (!e.result) return wrap;
+  const el = wrap.querySelector(".msg.bot"), status = (m, k = "") => { const s = el.querySelector(".status"); s.textContent = m; s.className = "status " + k; };
+  const verdict = async (v, fix = "") => {
+    const r = await post("api/translate/feedback", { english: e.english, lang: e.lang, machine: e.result.translation, verdict: v, fix });
+    if (!r.ok) return status("Not saved (" + (await errorOf(r)) + ").", "bad");
+    e.verdict = v; e.fix = fix; saveHistory();
+    wrap.replaceWith(renderEntry(e));
+  };
+  el.querySelector(".ok").onclick = () => verdict("right");
+  el.querySelector(".fixbtn").onclick = () => { el.querySelector(".fixrow").classList.toggle("hidden"); el.querySelector(".fixrow input").focus(); };
+  el.querySelector(".savefix").onclick = () => { const v = el.querySelector(".fixrow input").value.trim(); if (v) verdict("fix", v); };
+  el.querySelector(".hear").onclick = async (ev) => {
+    const btn = ev.currentTarget; let a = el.querySelector("audio");
+    if (a && a.dataset.text === spoken(e)) return a.play();
+    btn.disabled = true; btn.textContent = "Getting audio…";
+    try {
+      const r = await post("api/say", { text: spoken(e), lang: e.lang });
+      if (!r.ok) throw new Error(await errorOf(r));
+      if (!a) { a = document.createElement("audio"); a.controls = true; el.querySelector(".actions").after(a); }
+      a.src = URL.createObjectURL(await r.blob()); a.dataset.text = spoken(e); a.play().catch(() => {});
+    } catch (err) { status("No audio (" + err.message + ").", "bad"); }
+    finally { btn.disabled = false; btn.textContent = "Hear it"; }
+  };
+  el.querySelector(".recit").onclick = async () => {
+    const line = { id: "tr_" + Date.now().toString(36), text: spoken(e), en: e.english };
+    showTab("rec");
+    if (!state.speaker) { tr.pending = { line, lang: e.lang }; $("lang").value = e.lang; say("Fill in your name and consent, then Start: the translated sentence will be first.", "ok"); return; }
+    try { if (state.speaker.lang !== e.lang) await useLanguage(e.lang); } catch { return say("Couldn't switch language. Check your connection and try again.", "bad"); }
+    state.lines.splice(state.i, 0, line); show(); say("Added from the translator. Read it aloud, then keep it.", "ok");
+  };
+  return wrap;
+}
+
+tr.history.forEach((e) => $("chat").append(renderEntry(e)));
+$("ask").onsubmit = async (ev) => {
+  ev.preventDefault();
+  const english = $("question").value.trim();
+  if (!english || $("send").disabled) return;
+  const e = { english, lang: $("trLang").value };
+  let el = renderEntry(e); $("chat").append(el); el.scrollIntoView({ block: "end" });
+  $("question").value = ""; $("send").disabled = true; $("send").textContent = "Translating…";
+  try {
+    const r = await post("api/translate", { text: english, lang: e.lang });
+    if (!r.ok) throw new Error(await errorOf(r));
+    e.result = await r.json();
+    tr.history.push(e); saveHistory();
+  } catch (err) { e.error = err.message; }
+  finally { $("send").disabled = false; $("send").textContent = "Translate"; }
+  const done = renderEntry(e); el.replaceWith(done); done.scrollIntoView({ block: "nearest" });
+};
+$("question").addEventListener("keydown", (ev) => { if (ev.key === "Enter" && !ev.shiftKey) { ev.preventDefault(); $("ask").requestSubmit(); } });
+$("clearChat").onclick = () => { tr.history = []; saveHistory(); $("chat").innerHTML = ""; };
 </script>
 </body>
 </html>
