@@ -54,9 +54,21 @@ node test-call.cjs shona                      # a pretend phone call: no Twilio 
 ```
 
 To take real calls:
-1. Expose the server over HTTPS, for example with a Cloudflare tunnel.
+1. Expose the server over HTTPS, for example with a Cloudflare tunnel, or deploy the hosted version below.
 2. Set your Twilio number's voice webhook to `https://<host>/voice`.
 3. Set `TWILIO_AUTH_TOKEN` so that only Twilio-signed requests can start a call.
+
+### Hosted on Cloudflare Workers
+
+`agent/worker/` runs the same agent on the Cloudflare Workers free plan: one Durable Object per call holds the Twilio
+stream and the Gemini Live socket. The demo runs at `https://dzindelabs.tanakazinyengere2.workers.dev`.
+
+```bash
+cd agent/worker && npm install
+npx wrangler secret put GEMINI_API_KEY        # and TWILIO_AUTH_TOKEN
+npm run deploy
+AGENT_URL=https://<your worker> node ../test-call.cjs ndebele   # pretend call against the hosted agent
+```
 
 ## Data, consent and licences
 
