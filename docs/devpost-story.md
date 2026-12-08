@@ -41,3 +41,13 @@ Pronunciation is not polish; it is trust. Callers decide in the first second whe
 - Switch the agent's speech to the **Dzinde voice** trained on our speakers' recordings.
 - Grow the recorder into a paid community program for native speakers across Zimbabwe.
 - Offer a **developer API and paid plans**: hotlines, reminders, surveys and interviews in Shona and Ndebele, then more African languages.
+
+---
+
+## Additional info answers (for the Devpost form; not part of the public story)
+
+- **Track:** Track 1: The Voice AI Agent. **New or existing:** New (built from 1 December 2026). **Submitter type:** Individual. **Affiliation:** does not work for Twilio.
+- **Repository:** https://github.com/tanakazinyengere/dzindelabs (MIT licence).
+- **Architectural diagram:** docs/architecture.png (source docs/architecture.svg).
+- **Main technology requirement:** Twilio Programmable Voice and Media Streams. A Twilio phone number's voice webhook calls `POST /voice`; the server checks Twilio's request signature and answers with TwiML `<Connect><Stream>` and a one-time ticket. Twilio Media Streams then carries the caller's 8 kHz mu-law audio over a WebSocket to our Node.js server and plays the agent's speech back. We use the Media Streams `clear` message for barge-in (the agent stops when the caller talks) and a `mark` to hang up after the goodbye.
+- **Still needed before Submit:** public YouTube demo (under 3 minutes, a live call), the hosted agent URL, and the phone number judges can call (backend kept running until judging ends).

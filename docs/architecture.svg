@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#1f3d33"/>
+    </marker>
+    <style>
+      .box{fill:#fff;stroke:#1f3d33;stroke-width:2;rx:14}
+      .hot{fill:#e8f6f0}
+      .eng{fill:#fff6e6;stroke:#b07a1e}
+      .t{font-size:19px;font-weight:700;fill:#13241e}
+      .s{font-size:14.5px;fill:#33463f}
+      .l{font-size:13.5px;fill:#1f3d33;font-weight:600}
+      .line{stroke:#1f3d33;stroke-width:2.2;fill:none;marker-end:url(#a)}
+      .dash{stroke-dasharray:6 5}
+    </style>
+  </defs>
+  <rect width="1200" height="660" fill="#f6f8f7"/>
+  <text x="40" y="48" font-size="26" font-weight="800" fill="#13241e">Dzinde Labs: clinic phone agent in ChiShona and Zimbabwean Ndebele</text>
+  <text x="40" y="76" class="s">A live call, end to end. Solid arrows: every call. Dashed: how the language and the voice keep improving.</text>
+
+  <!-- caller -->
+  <rect x="40" y="130" width="190" height="120" class="box"/>
+  <text x="62" y="168" class="t">Caller</text>
+  <text x="62" y="194" class="s">Any phone in</text>
+  <text x="62" y="214" class="s">Zimbabwe or abroad</text>
+
+  <!-- twilio -->
+  <rect x="300" y="110" width="250" height="160" class="box hot"/>
+  <text x="322" y="148" class="t">Twilio Voice</text>
+  <text x="322" y="174" class="s">Phone number + webhook</text>
+  <text x="322" y="196" class="s">POST /voice → TwiML</text>
+  <text x="322" y="218" class="s">&lt;Connect&gt;&lt;Stream&gt;</text>
+  <text x="322" y="240" class="s">Media Streams (8 kHz μ-law)</text>
+
+  <!-- agent -->
+  <rect x="620" y="100" width="290" height="250" class="box"/>
+  <text x="642" y="138" class="t">Dzinde agent server</text>
+  <text x="642" y="162" class="s">Node.js, one WebSocket per call</text>
+  <text x="642" y="190" class="s">• signature check + one-time ticket</text>
+  <text x="642" y="212" class="s">• audio 8 kHz μ-law ↔ 16/24 kHz PCM</text>
+  <text x="642" y="234" class="s">• barge-in: caller talks → "clear"</text>
+  <text x="642" y="256" class="s">• tools: book visit, clinic facts,</text>
+  <text x="656" y="276" class="s">emergency (call 994), hang up</text>
+  <text x="642" y="304" class="s">• call log + reference numbers</text>
+
+  <!-- gemini -->
+  <rect x="980" y="110" width="190" height="160" class="box"/>
+  <text x="1000" y="148" class="t">Gemini Live</text>
+  <text x="1000" y="174" class="s">Real-time session</text>
+  <text x="1000" y="196" class="s">listens, reasons,</text>
+  <text x="1000" y="218" class="s">calls tools, speaks</text>
+
+  <!-- arrows main path -->
+  <path d="M230 180 H296" class="line"/>
+  <path d="M296 210 H234" class="line"/>
+  <text x="236" y="170" class="l">voice</text>
+  <path d="M550 175 H616" class="line"/>
+  <path d="M616 205 H554" class="line"/>
+  <text x="556" y="166" class="l">wss</text>
+  <path d="M910 175 H976" class="line"/>
+  <path d="M976 205 H914" class="line"/>
+  <text x="912" y="166" class="l">audio</text>
+
+  <!-- clinic data -->
+  <rect x="620" y="400" width="290" height="96" class="box"/>
+  <text x="642" y="436" class="t">Clinic data</text>
+  <text x="642" y="460" class="s">hours, services, fees, location;</text>
+  <text x="642" y="480" class="s">answers come only from here</text>
+  <path d="M765 400 V354" class="line"/>
+
+  <!-- engine -->
+  <rect x="980" y="330" width="190" height="290" class="box eng"/>
+  <text x="1000" y="366" class="t">Dzinde engine</text>
+  <text x="1000" y="388" class="s">(private)</text>
+  <text x="1000" y="414" class="s">• Zimbabwean Ndebele</text>
+  <text x="1012" y="434" class="s">word library</text>
+  <text x="1000" y="458" class="s">• Zulu guard + word</text>
+  <text x="1012" y="478" class="s">guide for the agent</text>
+  <text x="1000" y="502" class="s">• pronunciation</text>
+  <text x="1012" y="522" class="s">checks by ear</text>
+  <text x="1000" y="546" class="s">• native-speaker</text>
+  <text x="1012" y="566" class="s">review + translator</text>
+  <path d="M1000 330 C 960 300, 950 290, 912 290" class="line dash"/>
+  <text x="1040" y="320" class="l">word guide</text>
+
+  <!-- recorder + voice -->
+  <rect x="40" y="400" width="250" height="120" class="box"/>
+  <text x="62" y="436" class="t">Recorder</text>
+  <text x="62" y="460" class="s">native speakers read and fix</text>
+  <text x="62" y="480" class="s">clinic sentences, with consent</text>
+  <rect x="330" y="400" width="250" height="120" class="box"/>
+  <text x="352" y="436" class="t">Dzinde voice</text>
+  <text x="352" y="460" class="s">fine-tuned Shona/Ndebele</text>
+  <text x="352" y="480" class="s">voice (free Kaggle GPU)</text>
+  <path d="M290 460 H326" class="line dash"/>
+  <path d="M165 520 C 300 650, 850 650, 976 600" class="line dash"/>
+  <text x="600" y="570" class="l">corrections and recordings improve the engine</text>
+  <path d="M455 400 C 470 330, 560 320, 616 330" class="line dash"/>
+  <text x="300" y="372" class="l">next: our own voice</text>
+</svg>
