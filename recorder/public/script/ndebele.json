@@ -2,19 +2,19 @@
  {
   "id": "nd0001",
   "theme": 0,
-  "text": "Salibonani, le emtholampilo wase-Mpilo Hospital, ngingakuphathisa njani lamuhla?",
+  "text": "Salibonani, le emtholampilo wase-Mpilo Hospital, ngingakuphathisa njani namuhla?",
   "en": "Hello, this is Mpilo Hospital clinic, how can I help you today?"
  },
  {
   "id": "nd0002",
   "theme": 0,
-  "text": "Litshona njani, wena ukhulumisa umtholampilo waseLuveve lamuhla.",
+  "text": "Litshona njani, wena ukhulumisa umtholampilo waseLuveve namuhla.",
   "en": "Good afternoon, you are speaking to Luveve clinic today."
  },
  {
   "id": "nd0003",
   "theme": 0,
-  "text": "Siyakwamukela emtholampilo wethu, unjani umhlaba wakho lamuhla?",
+  "text": "Siyakwamukela emtholampilo wethu, unjani umhlaba wakho namuhla?",
   "en": "Welcome to our clinic, how are you doing today?"
  },
  {
@@ -38,7 +38,7 @@
  {
   "id": "nd0007",
   "theme": 0,
-  "text": "Sicela ukwazi ulimi olufuna ukusebenzisa lamuhla.",
+  "text": "Sicela ukwazi ulimi olufuna ukusebenzisa namuhla.",
   "en": "Please let us know the language you want to use today."
  },
  {
@@ -122,7 +122,7 @@
  {
   "id": "nd0021",
   "theme": 0,
-  "text": "Lihlupho luphi olulani lamuhla emzimbeni wakho?",
+  "text": "Lihlupho luphi olulani namuhla emzimbeni wakho?",
   "en": "What problem do you have in your body today?"
  },
  {
@@ -170,7 +170,7 @@
  {
   "id": "nd0029",
   "theme": 0,
-  "text": "Lamuhla ngizwa ikhanda litshisa njalo ngilekhwehlela.",
+  "text": "Namuhla ngizwa ikhanda litshisa njalo ngilekhwehlela.",
   "en": "Today I feel my head burning and I also have a cough."
  },
  {
@@ -182,7 +182,7 @@
  {
   "id": "nd0031",
   "theme": 0,
-  "text": "Kulungile, sesikubhalile emagatsheni ethu wonke lamuhla.",
+  "text": "Kulungile, sesikubhalile emagatsheni ethu wonke namuhla.",
   "en": "Alright, we have now registered you in our system today."
  },
  {
@@ -242,7 +242,7 @@
  {
   "id": "nd0041",
   "theme": 1,
-  "text": "Lamuhla ngiphethwe ngumhloko obuhlungu kakhulu lomphezulu otshisa kakhulu.",
+  "text": "Namuhla ngiphethwe ngumhloko obuhlungu kakhulu lomphezulu otshisa kakhulu.",
   "en": "Today I have a very painful headache and a high fever."
  },
  {
@@ -284,7 +284,7 @@
  {
   "id": "nd0048",
   "theme": 1,
-  "text": "Umphimbo wami ubuhlungu kakhulu nxa ngigwinya amathe lamuhla.",
+  "text": "Umphimbo wami ubuhlungu kakhulu nxa ngigwinya amathe namuhla.",
   "en": "My throat is very painful whenever I swallow saliva today."
  },
  {
@@ -296,7 +296,7 @@
  {
   "id": "nd0050",
   "theme": 1,
-  "text": "Umntwana wami uyaqala ukuhambisa isisu lokuphalaza lamuhla ekuseni.",
+  "text": "Umntwana wami uyaqala ukuhambisa isisu lokuphalaza namuhla ekuseni.",
   "en": "My child started having diarrhoea and vomiting this morning."
  },
  {
@@ -308,7 +308,7 @@
  {
   "id": "nd0052",
   "theme": 1,
-  "text": "Ngitshisekelwa ngisesiswini njalo angikwazi ukudla lutho lamuhla.",
+  "text": "Ngitshisekelwa ngisesiswini njalo angikwazi ukudla lutho namuhla.",
   "en": "I have a burning sensation in my stomach and I cannot eat anything today."
  },
  {
@@ -326,7 +326,7 @@
  {
   "id": "nd0055",
   "theme": 1,
-  "text": "Umlenze wami wesidla uyaqaqamba njalo uvimbile kancane lamuhla.",
+  "text": "Umlenze wami wesidla uyaqaqamba njalo uvimbile kancane namuhla.",
   "en": "My right leg is throbbing with pain and slightly swollen today."
  },
  {
@@ -362,7 +362,7 @@
  {
   "id": "nd0061",
   "theme": 1,
-  "text": "Ngilomntwana esiswini kodwa kulegazana eliphumayo lamuhla ekuseni.",
+  "text": "Ngilomntwana esiswini kodwa kulegazana eliphumayo namuhla ekuseni.",
   "en": "I am pregnant but there is a little blood coming out this morning."
  },
  {
@@ -386,7 +386,7 @@
  {
   "id": "nd0065",
   "theme": 1,
-  "text": "Ulosane lwami kalufuni ukuncinda njalo luyaqhaqhazela kakhulu lamuhla.",
+  "text": "Ulosane lwami kalufuni ukuncinda njalo luyaqhaqhazela kakhulu namuhla.",
   "en": "My infant refuses to breastfeed and is shivering heavily today."
  },
  {
@@ -404,13 +404,13 @@
  {
   "id": "nd0068",
   "theme": 1,
-  "text": "Ngifuna ukubona udokotela lamuhla ngenxa yoqhuqho olungasambiyo emzimbeni.",
+  "text": "Ngifuna ukubona udokotela namuhla ngenxa yoqhuqho olungasambiyo emzimbeni.",
   "en": "I want to see a doctor today because of persistent chills in my body."
  },
  {
   "id": "nd0069",
   "theme": 1,
-  "text": "Amehlo ami abomvu njalo ayaluma sibili kusukela kusasa lamuhla.",
+  "text": "Amehlo ami abomvu njalo ayaluma sibili kusukela kusasa namuhla.",
   "en": "My eyes are red and itching very badly since early morning today."
  },
  {
@@ -494,7 +494,7 @@
  {
   "id": "nd0083",
   "theme": 2,
-  "text": "Ubuhlungu lobu buqale lamuhla kumbe ngesonto eledluleyo?",
+  "text": "Ubuhlungu lobu buqale namuhla kumbe ngesonto eledluleyo?",
   "en": "Did this pain start today or last week?"
  },
  {
@@ -524,7 +524,7 @@
  {
   "id": "nd0088",
   "theme": 2,
-  "text": "Kube buhlungu okwangaki ukuhlanza kwakho lamuhla?",
+  "text": "Kube buhlungu okwangaki ukuhlanza kwakho namuhla?",
   "en": "How many times have you vomited today?"
  },
  {
@@ -554,7 +554,7 @@
  {
   "id": "nd0093",
   "theme": 2,
-  "text": "Amaphilisi mpi osethathe wona kusukela ekuseni lamuhla?",
+  "text": "Amaphilisi mpi osethathe wona kusukela ekuseni namuhla?",
   "en": "Which pills have you taken since this morning?"
  },
  {
@@ -596,13 +596,13 @@
  {
   "id": "nd0100",
   "theme": 2,
-  "text": "Uke waphuza imithi yesintu kumbe eye-pharmacy lamuhla?",
+  "text": "Uke waphuza imithi yesintu kumbe eye-pharmacy namuhla?",
   "en": "Have you taken traditional medicines or pharmacy medicine today?"
  },
  {
   "id": "nd0101",
   "theme": 2,
-  "text": "Lomkhuhlane uqale izolo kumbe kusekuseni kakhulu lamuhla?",
+  "text": "Lomkhuhlane uqale izolo kumbe kusekuseni kakhulu namuhla?",
   "en": "Did this fever start yesterday or early this morning?"
  },
  {
@@ -710,7 +710,7 @@
  {
   "id": "nd0119",
   "theme": 2,
-  "text": "Khona kulegazi elibonakalayo kumchitheko wakho lamuhla na?",
+  "text": "Khona kulegazi elibonakalayo kumchitheko wakho namuhla na?",
   "en": "Is there visible blood in your discharge today?"
  },
  {
@@ -728,7 +728,7 @@
  {
   "id": "nd0122",
   "theme": 3,
-  "text": "Phumula kakhulu emsebenzini lamuhla ukuze umzimba uthole amandla.",
+  "text": "Phumula kakhulu emsebenzini namuhla ukuze umzimba uthole amandla.",
   "en": "Rest a lot from work today so your body regains strength."
  },
  {
@@ -806,7 +806,7 @@
  {
   "id": "nd0135",
   "theme": 3,
-  "text": "Ungakhohlwa ukunatha amaphilisi akho njengokusho kadokotela lamuhla.",
+  "text": "Ungakhohlwa ukunatha amaphilisi akho njengokusho kadokotela namuhla.",
   "en": "Don't forget to take your pills today as instructed by the doctor."
  },
  {
@@ -824,7 +824,7 @@
  {
   "id": "nd0138",
   "theme": 3,
-  "text": "Hlala phansi ungenzi umsebenzi olukhuni lamuhla ukuze welapheke.",
+  "text": "Hlala phansi ungenzi umsebenzi olukhuni namuhla ukuze welapheke.",
   "en": "Sit down and do no hard work today so that you heal."
  },
  {
@@ -848,7 +848,7 @@
  {
   "id": "nd0142",
   "theme": 3,
-  "text": "Ungahambi ukutshiswa lilanga nxa ungezwa kuhle emzimbeni lamuhla.",
+  "text": "Ungahambi ukutshiswa lilanga nxa ungezwa kuhle emzimbeni namuhla.",
   "en": "Don't walk in the hot sun if you feel unwell today."
  },
  {
@@ -962,7 +962,7 @@
  {
   "id": "nd0161",
   "theme": 4,
-  "text": "Salibonani, wamkelekile emtholampilo wethu lamuhla.",
+  "text": "Salibonani, wamkelekile emtholampilo wethu namuhla.",
   "en": "Hello, welcome to our clinic today."
  },
  {
@@ -1016,7 +1016,7 @@
  {
   "id": "nd0170",
   "theme": 4,
-  "text": "Ngicela ukususa usuku lwami ngoba ngiyagula lamuhla.",
+  "text": "Ngicela ukususa usuku lwami ngoba ngiyagula namuhla.",
   "en": "Please cancel my date because I am sick today."
  },
  {
@@ -1040,7 +1040,7 @@
  {
   "id": "nd0174",
   "theme": 4,
-  "text": "U-Gugu uleminyaka engamatshumi amabili lanhlanu lamuhla.",
+  "text": "U-Gugu uleminyaka engamatshumi amabili lanhlanu namuhla.",
   "en": "Gugu is twenty-five years old today."
  },
  {
@@ -1196,13 +1196,13 @@
  {
   "id": "nd0200",
   "theme": 4,
-  "text": "Thatha amaphilisi amabili ngoLwesithathu njalo lamuhla ntambama.",
+  "text": "Thatha amaphilisi amabili ngoLwesithathu njalo namuhla ntambama.",
   "en": "Take two pills on Wednesday and also today in the afternoon."
  },
  {
   "id": "nd0201",
   "theme": 5,
-  "text": "Siyakwamukela emtholampilo, ungacela nini usizo lamuhla?",
+  "text": "Siyakwamukela emtholampilo, ungacela nini usizo namuhla?",
   "en": "Welcome to the clinic, when can you ask for help today?"
  },
  {
@@ -1262,7 +1262,7 @@
  {
   "id": "nd0211",
   "theme": 5,
-  "text": "Sihlele ingxoxo ladokotela lamuhla ebusuku kumbe kusasa ekuseni?",
+  "text": "Sihlele ingxoxo ladokotela namuhla ebusuku kumbe kusasa ekuseni?",
   "en": "Should we schedule a consultation with the doctor tonight or tomorrow morning?"
  },
  {
@@ -1370,7 +1370,7 @@
  {
   "id": "nd0229",
   "theme": 5,
-  "text": "Gxila eselulekweni sikadokotela, uze emtholampilo masinyane lamuhla.",
+  "text": "Gxila eselulekweni sikadokotela, uze emtholampilo masinyane namuhla.",
   "en": "Focus on the doctor's advice, come to the clinic immediately today."
  },
  {

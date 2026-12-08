@@ -15,12 +15,12 @@ UA = {"User-Agent": "DzindeResearch/0.1 (language research)"}
 
 
 def get(url):
-    for attempt in range(4):
+    for attempt in range(7):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
                 return json.load(r)
-        except Exception as e:  # rate limits or a dropped connection: wait and retry
-            time.sleep(3 * (attempt + 1))
+        except Exception as e:  # rate limits or a dropped connection: back off and retry
+            time.sleep(min(90, 5 * 2 ** attempt))
             last = e
     raise last
 
@@ -39,7 +39,7 @@ def zulu_wiki(target_chars=3_000_000):
             seen.add(p["pageid"])
             parts.append(p["extract"])
             total += len(p["extract"])
-        time.sleep(0.5)
+        time.sleep(2)
     out.write_text("\n\n".join(parts), encoding="utf-8")
     print(f"zulu wikipedia: {len(parts)} articles, {total} chars")
 
@@ -61,6 +61,9 @@ def open_bible(config, lang, rows=3000):
 
 
 if __name__ == "__main__":
-    open_bible("Ndebele", "ndebele")
-    open_bible("Shona", "shona")
-    zulu_wiki()
+    import sys
+    for what in sys.argv[1:] or ["ndebele", "shona", "zulu"]:
+        if what == "zulu":
+            zulu_wiki()
+        else:
+            open_bible(what.capitalize(), what)
