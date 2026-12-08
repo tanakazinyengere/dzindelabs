@@ -2,7 +2,7 @@
 // Twilio calls POST /voice -> we answer with TwiML that opens a Media Stream to wss://<host>/media.
 // Each call is bridged to a Gemini real-time (Live) session: caller audio in, spoken reply out, with barge-in,
 // clinic tools (booking, clinic facts, emergency guidance, hang-up) and a transcript per call in calls/.
-// Env: PORT (8795), GEMINI_API_KEY (else read from the local credentials file), LIVE_MODEL, VOICE,
+// Env: PORT (8795), GEMINI_API_KEY (else KEY_FILE in .env.local, see keys.cjs), LIVE_MODEL, VOICE,
 //      PUBLIC_HOST (else taken from the request), TWILIO_AUTH_TOKEN (if set, /voice requests must be signed by Twilio).
 const http = require("http");
 const fs = require("fs");
@@ -14,9 +14,7 @@ const { twilioToGemini, geminiToTwilio } = require("./audio.cjs");
 const PORT = Number(process.env.PORT || 8795);
 const MODEL = process.env.LIVE_MODEL || "gemini-3.8-live";
 const VOICE = process.env.VOICE || "Kore";
-const KEY = process.env.GEMINI_API_KEY || (() => {
-  try { return (fs.readFileSync("C:/Users/User/projects/_ops/credentials.md", "utf8").match(/`GEMINI_API_KEY`[^`]*`([^`]+)`/) || [])[1]; } catch { return ""; }
-})();
+const KEY = (() => { try { return require("../keys.cjs").geminiKey(); } catch { return ""; } })();
 const CLINIC = JSON.parse(fs.readFileSync(path.join(__dirname, "clinic.json"), "utf8"));
 const CALLS = path.join(__dirname, "calls");
 fs.mkdirSync(CALLS, { recursive: true });

@@ -15,7 +15,7 @@ const CALLER = {
 const OUT = path.join(__dirname, "out");
 fs.mkdirSync(OUT, { recursive: true });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const key = (fs.readFileSync("C:/Users/User/projects/_ops/credentials.md", "utf8").match(/`GEMINI_API_KEY`[^`]*`([^`]+)`/) || [])[1];
+const key = require("../keys.cjs").geminiKey();
 
 // Caller voice: made once with the real-time model reading the line, cached in out/caller-<lang>.pcm (24 kHz).
 async function callerAudio() {

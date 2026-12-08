@@ -1,10 +1,9 @@
-// node gemini_tts.cjs [list]   Reads the test sentences with Gemini's speech model (free API key, read from credentials.md
+// node gemini_tts.cjs [list]   Reads the test sentences with Gemini's speech model (free API key, read via keys.cjs
 // inside this script and never printed). "list" prints the available speech-capable model names only.
 // Output: out/gemini/<id>.wav
 const fs = require("fs");
 const path = require("path");
-const creds = fs.readFileSync("C:/Users/User/projects/_ops/credentials.md", "utf8");
-const key = (creds.match(/`GEMINI_API_KEY`[^`]*`([^`]+)`/) || [])[1];
+const key = require("../keys.cjs").geminiKey();
 if (!key) { console.error("no Gemini key found"); process.exit(1); }
 const API = "https://generativelanguage.googleapis.com/v1beta";
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

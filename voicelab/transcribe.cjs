@@ -1,8 +1,7 @@
 // node transcribe.cjs <wav> [<wav>...]   Asks Gemini (free key, read inside this script, never printed) to write down
 // exactly what is said in each clip, so we can check whether a voice read extra words. Prints the transcript only.
 const fs = require("fs");
-const creds = fs.readFileSync("C:/Users/User/projects/_ops/credentials.md", "utf8");
-const key = (creds.match(/`GEMINI_API_KEY`[^`]*`([^`]+)`/) || [])[1];
+const key = require("../keys.cjs").geminiKey();
 const MODEL = process.env.MODEL || "gemini-3.8-flash";
 (async () => {
   for (const file of process.argv.slice(2)) {

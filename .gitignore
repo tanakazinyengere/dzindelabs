@@ -15,3 +15,6 @@ agent/out/
 *.pcm
 train/kaggle-build/
 train/kaggle-out/
+.env.local
+research/*/downloads/
+research/*/text/

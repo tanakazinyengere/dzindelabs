@@ -3,7 +3,7 @@
 // Lower = clearer. Writes out/intelligibility.json and prints a table.
 const fs = require("fs");
 const path = require("path");
-const key = (fs.readFileSync("C:/Users/User/projects/_ops/credentials.md", "utf8").match(/`GEMINI_API_KEY`[^`]*`([^`]+)`/) || [])[1];
+const key = require("../keys.cjs").geminiKey();
 const MODEL = process.env.MODEL || "gemini-3.8-flash";
 const OUT = path.join(__dirname, "out");
 const LINES = JSON.parse(fs.readFileSync(path.join(__dirname, "sentences.json"), "utf8"));

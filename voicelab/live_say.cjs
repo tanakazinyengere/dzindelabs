@@ -2,7 +2,7 @@
 // out/live/<id>.wav, to hear whether the phone-speed model keeps the clicks. Key read here, never printed.
 const fs = require("fs");
 const path = require("path");
-const key = (fs.readFileSync("C:/Users/User/projects/_ops/credentials.md", "utf8").match(/`GEMINI_API_KEY`[^`]*`([^`]+)`/) || [])[1];
+const key = require("../keys.cjs").geminiKey();
 const model = process.argv[2] || "gemini-3.8-live";
 const S = JSON.parse(fs.readFileSync(path.join(__dirname, "sentences.json"), "utf8"));
 const OUT = path.join(__dirname, "out", "live");

@@ -2,8 +2,7 @@
 // dataset (CC-BY-SA, with the true text), asks Gemini (free key, never printed) to transcribe them, and prints the word error rate.
 const fs = require("fs");
 const path = require("path");
-const creds = fs.readFileSync("C:/Users/User/projects/_ops/credentials.md", "utf8");
-const key = (creds.match(/`GEMINI_API_KEY`[^`]*`([^`]+)`/) || [])[1];
+const key = require("../keys.cjs").geminiKey();
 const MODEL = process.env.MODEL || "gemini-3.8-flash";
 const COUNT = Number(process.argv[2] || 4);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

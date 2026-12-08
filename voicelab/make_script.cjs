@@ -3,8 +3,7 @@
 // ../recorder/public/script/<lang>.json. Readers correct the wording while recording, so the drafts only need to be close.
 const fs = require("fs");
 const path = require("path");
-const creds = fs.readFileSync("C:/Users/User/projects/_ops/credentials.md", "utf8");
-const key = (creds.match(/`GEMINI_API_KEY`[^`]*`([^`]+)`/) || [])[1];
+const key = require("../keys.cjs").geminiKey();
 const MODEL = process.env.MODEL || "gemini-3.8-flash";
 const PER = Number(process.argv[2] || 40);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
