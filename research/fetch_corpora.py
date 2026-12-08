@@ -2,8 +2,8 @@
 
     python -I fetch_corpora.py
 
-- Zulu Wikipedia (CC-BY-SA): random articles as plain text -> zulu/text/zuwiki.txt. Used ONLY as the "this is Zulu" side
-  of the comparison, never as Ndebele data.
+- Zulu Wikipedia (CC-BY-SA) and the Vukuzenzele Zulu newspaper (CC-BY-4.0) -> zulu/text/. Used ONLY as the
+  "this is Zulu" side of the comparison, never as Ndebele data.
 - Open Bible Ndebele and Shona transcripts (CC-BY-SA, Biblica open.bible via davidguzmanr/open-bible-resources)
   -> ndebele/text/openbible.txt, shona/text/openbible.txt.
 """
@@ -25,23 +25,30 @@ def get(url):
     raise last
 
 
-def zulu_wiki(target_chars=3_000_000):
-    out = HERE / "zulu" / "text" / "zuwiki.txt"
+def hf_rows(dataset, config, splits, out_name, lang, field="text"):
+    """All rows of a Hugging Face dataset config, via the public datasets-server API (100 rows per request)."""
+    out = HERE / lang / "text" / f"{out_name}.txt"
     out.parent.mkdir(parents=True, exist_ok=True)
-    seen, total, parts = set(), 0, []
-    while total < target_chars and len(seen) < 6000:
-        q = urllib.parse.urlencode({"action": "query", "format": "json", "generator": "random", "grnnamespace": 0, "grnlimit": 20,
-                                    "prop": "extracts", "explaintext": 1, "exlimit": 20})
-        pages = get(f"https://zu.wikipedia.org/w/api.php?{q}").get("query", {}).get("pages", {})
-        for p in pages.values():
-            if p["pageid"] in seen or len(p.get("extract", "")) < 300:
-                continue
-            seen.add(p["pageid"])
-            parts.append(p["extract"])
-            total += len(p["extract"])
-        time.sleep(2)
-    out.write_text("\n\n".join(parts), encoding="utf-8")
-    print(f"zulu wikipedia: {len(parts)} articles, {total} chars")
+    texts = []
+    for split in splits:
+        offset = 0
+        while True:
+            q = urllib.parse.urlencode({"dataset": dataset, "config": config, "split": split, "offset": offset, "length": 100})
+            rows = get(f"https://datasets-server.huggingface.co/rows?{q}").get("rows", [])
+            if not rows:
+                break
+            texts += [r["row"][field] for r in rows if r["row"].get(field)]
+            offset += 100
+            time.sleep(0.3)
+    out.write_text("\n\n".join(texts), encoding="utf-8")
+    print(f"{dataset} {config}: {len(texts)} texts, {sum(map(len, texts))} chars")
+
+
+def zulu():
+    # Zulu Wikipedia (CC-BY-SA) and the Vukuzenzele government newspaper in Zulu (dsfsi, CC-BY-4.0).
+    # Used ONLY as the "this is Zulu" side of the comparison, never as Ndebele data.
+    hf_rows("wikimedia/wikipedia", "20231101.zu", ["train"], "zuwiki", "zulu")
+    hf_rows("dsfsi/vukuzenzele-monolingual", "zul", ["train", "test", "eval"], "vukuzenzele", "zulu")
 
 
 def open_bible(config, lang, rows=3000):
@@ -64,6 +71,6 @@ if __name__ == "__main__":
     import sys
     for what in sys.argv[1:] or ["ndebele", "shona", "zulu"]:
         if what == "zulu":
-            zulu_wiki()
+            zulu()
         else:
             open_bible(what.capitalize(), what)

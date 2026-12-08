@@ -18,3 +18,7 @@ train/kaggle-out/
 .env.local
 research/*/downloads/
 research/*/text/
+
+# Dzinde engine data (private moat): derived word lists stay out of the public repo
+research/ndebele/lexicon.tsv
+research/ndebele/zulu-markers.json

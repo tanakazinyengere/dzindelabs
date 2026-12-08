@@ -608,7 +608,7 @@
  {
   "id": "nd0102",
   "theme": 2,
-  "text": "Izinyawo zakho azizimbelanga kumbe ukuvuvuka okuthile njalo?",
+  "text": "Inyawo zakho azizimbelanga kumbe ukuvuvuka okuthile njalo?",
   "en": "Are your feet swollen or showing any other swelling?"
  },
  {
@@ -638,7 +638,7 @@
  {
   "id": "nd0107",
   "theme": 2,
-  "text": "Uphazamiseka ukuphefumula nxa ukhuluma nathi ecingweni?",
+  "text": "Uphazamiseka ukuphefumula nxa ukhuluma lathi ecingweni?",
   "en": "Is your breathing disturbed while talking to us on the phone?"
  },
  {
@@ -752,7 +752,7 @@
  {
   "id": "nd0126",
   "theme": 3,
-  "text": "Fonela i-ambhulansi masinyane nxa uqala ukuhluleka ukuphefumula.",
+  "text": "Fonela i-ambhulansi masinyane nxa uqala ukwehluleka ukuphefumula.",
   "en": "Call an ambulance immediately if you start having trouble breathing."
  },
  {
@@ -770,7 +770,7 @@
  {
   "id": "nd0129",
   "theme": 3,
-  "text": "Natha umuthi wakho wemkhuhlane phakathi kwamahora layitshumi lamabili.",
+  "text": "Natha umuthi wakho wemkhuhlane phakathi kwamahola layitshumi lamabili.",
   "en": "Take your fever medicine every twelve hours."
  },
  {
@@ -806,7 +806,7 @@
  {
   "id": "nd0135",
   "theme": 3,
-  "text": "Ungakhohlwa ukunatha amaphilisi akho njengokusho kadokotela namuhla.",
+  "text": "Ungakhohlwa ukunatha amaphilisi akho njengokutsho kadokotela namuhla.",
   "en": "Don't forget to take your pills today as instructed by the doctor."
  },
  {
@@ -836,7 +836,7 @@
  {
   "id": "nd0140",
   "theme": 3,
-  "text": "Nxa umkhuhlane ungapheli masinyane, shayela ucingo kulomtholampilo njalo.",
+  "text": "Nxa umkhuhlane ungapheli masinyane, tshayela ucingo kulomtholampilo njalo.",
   "en": "If the fever doesn't go away quickly, call this clinic again."
  },
  {
@@ -896,7 +896,7 @@
  {
   "id": "nd0150",
   "theme": 3,
-  "text": "Hlola ukutshisa komzimba wakho ngemva kwamahora amane njalo njalo.",
+  "text": "Hlola ukutshisa komzimba wakho ngemva kwamahola amane njalo njalo.",
   "en": "Check your body temperature every four hours continuously."
  },
  {
@@ -920,7 +920,7 @@
  {
   "id": "nd0154",
   "theme": 3,
-  "text": "Shayela i-ambhulansi nxa ugogo ehluleka ukuvuka kumbe ukukhuluma.",
+  "text": "Tshayela i-ambhulansi nxa ugogo ehluleka ukuvuka kumbe ukukhuluma.",
   "en": "Call an ambulance if grandmother is unable to wake up or speak."
  },
  {
