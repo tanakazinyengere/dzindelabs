@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+voicelab/out/
+recorder/recordings/
+node_modules/
+.env
+.dev.vars
+*.pth
+*.wav
+*.webm

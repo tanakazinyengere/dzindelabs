@@ -1,0 +1,1442 @@
+[
+ {
+  "id": "sn0001",
+  "theme": 0,
+  "text": "Mhoroi madii henyu, makasvikira paHarare Central Clinic.",
+  "en": "Hello, how are you, you have reached Harare Central Clinic."
+ },
+ {
+  "id": "sn0002",
+  "theme": 0,
+  "text": "Mangwanani akanaka, ndingakubatsirai nei nhasi pano pakiriniki?",
+  "en": "Good morning, how can I help you today here at the clinic?"
+ },
+ {
+  "id": "sn0003",
+  "theme": 0,
+  "text": "Masikati, tinokutendai nekufonera kiriniki yedu nhasi.",
+  "en": "Good afternoon, thank you for calling our clinic today."
+ },
+ {
+  "id": "sn0004",
+  "theme": 0,
+  "text": "Manheru henyu, ndinonzi Rudo, ndingakubatsiraiwo papi nhasi?",
+  "en": "Good evening, my name is Rudo, how may I assist you today?"
+ },
+ {
+  "id": "sn0005",
+  "theme": 0,
+  "text": "Mhoro shamwari, ndiri mubatsiri wako wenharembozha pano pakiriniki.",
+  "en": "Hello friend, I am your automated phone assistant here at the clinic."
+ },
+ {
+  "id": "sn0006",
+  "theme": 0,
+  "text": "Unoda kuti titaure neChiShona kana kuti neChirungu?",
+  "en": "Would you like us to speak in Shona or in English?"
+ },
+ {
+  "id": "sn0007",
+  "theme": 0,
+  "text": "Taurai ChiShona kana muchida kuti tienderere mberi.",
+  "en": "Say Shona if you want us to continue."
+ },
+ {
+  "id": "sn0008",
+  "theme": 0,
+  "text": "Kana muchida kutaura neChiShona, chingotaurai henyu kuti ehe.",
+  "en": "If you prefer speaking in Shona, simply say yes."
+ },
+ {
+  "id": "sn0009",
+  "theme": 0,
+  "text": "Unonyatsonzwa mutauro upi zviri nyore nhasi?",
+  "en": "Which language do you feel most comfortable using today?"
+ },
+ {
+  "id": "sn0010",
+  "theme": 0,
+  "text": "Chisarudza mutauro waunoda kuti tishandise parunhare runo.",
+  "en": "Choose the language you want us to use on this call."
+ },
+ {
+  "id": "sn0011",
+  "theme": 0,
+  "text": "Ndingazivewo zita renyu rizere nemutupo wenyu?",
+  "en": "May I know your full name and your surname?"
+ },
+ {
+  "id": "sn0012",
+  "theme": 0,
+  "text": "Munonzi anani zvakare mutauriri wangu anhasi?",
+  "en": "What is your name again, my caller today?"
+ },
+ {
+  "id": "sn0013",
+  "theme": 0,
+  "text": "Ndokumbirawo mundiudze zita nemadunhurirwa emurwere wacho.",
+  "en": "Please tell me the patient's first name and surname."
+ },
+ {
+  "id": "sn0014",
+  "theme": 0,
+  "text": "Zita renyu ndiani, ndigonyora pasi mudura redu?",
+  "en": "What is your name, so I can write it down in our system?"
+ },
+ {
+  "id": "sn0015",
+  "theme": 0,
+  "text": "Ndinonzi Tatenda, ndimi vanaani vari kutaura neni?",
+  "en": "My name is Tatenda, who am I speaking with?"
+ },
+ {
+  "id": "sn0016",
+  "theme": 0,
+  "text": "Zita rangu ndinonzi Farai Moyo, ndiri kufona pamba.",
+  "en": "My name is Farai Moyo, I am calling from home."
+ },
+ {
+  "id": "sn0017",
+  "theme": 0,
+  "text": "Ndinonzi Chipo Sibanda, ndinoda kuona chiremba nhasi.",
+  "en": "My name is Chipo Sibanda, I need to see a doctor today."
+ },
+ {
+  "id": "sn0018",
+  "theme": 0,
+  "text": "Maita basa, ndiri kufonera amai vangu Mai Tendai.",
+  "en": "Thank you, I am calling on behalf of my mother Mai Tendai."
+ },
+ {
+  "id": "sn0019",
+  "theme": 0,
+  "text": "Mune makore mangani ekuberekwa panguva ino?",
+  "en": "How old are you at this current time?"
+ },
+ {
+  "id": "sn0020",
+  "theme": 0,
+  "text": "Ndokumbirawo kuziva zera remunhu anoda kurapwa uyu.",
+  "en": "Please may I know the age of the person seeking treatment."
+ },
+ {
+  "id": "sn0021",
+  "theme": 0,
+  "text": "Murwere wenyu ane makore mangani ekuberekwa chaizvo?",
+  "en": "How old is your patient exactly?"
+ },
+ {
+  "id": "sn0022",
+  "theme": 0,
+  "text": "Makazvarwa mugore ripi, ndigonyora zera renyu zvakanaka?",
+  "en": "Which year were you born in, so I can record your age correctly?"
+ },
+ {
+  "id": "sn0023",
+  "theme": 0,
+  "text": "Ndine makore makumi matatu nemashanu ekuberekwa nhasi.",
+  "en": "I am thirty-five years old today."
+ },
+ {
+  "id": "sn0024",
+  "theme": 0,
+  "text": "Mwana wangu uyu achangosvitsa makore mashanu chete.",
+  "en": "This child of mine has just reached five years old."
+ },
+ {
+  "id": "sn0025",
+  "theme": 0,
+  "text": "Gore rino ndichasvitsa makore makumi mana nemana.",
+  "en": "This year I will turn forty-four years old."
+ },
+ {
+  "id": "sn0026",
+  "theme": 0,
+  "text": "Muri kufona muri kuraini ripi pano muHarare?",
+  "en": "Which neighborhood are you calling from here in Harare?"
+ },
+ {
+  "id": "sn0027",
+  "theme": 0,
+  "text": "Munogara mubhuku ripi kana kuti musha upi?",
+  "en": "Which village or residential area do you stay in?"
+ },
+ {
+  "id": "sn0028",
+  "theme": 0,
+  "text": "Ndokumbirawo kuziva sabhabha yamunogara mariri nhasi.",
+  "en": "Please may I know the suburb where you live today."
+ },
+ {
+  "id": "sn0029",
+  "theme": 0,
+  "text": "Musha wenyu unowanikwa papi mudunhu rino remuHarare?",
+  "en": "Where is your residence located within this greater Harare area?"
+ },
+ {
+  "id": "sn0030",
+  "theme": 0,
+  "text": "Uri kufona uchibva kupi, kuMbare here kana kuHighfield?",
+  "en": "Where are you calling from, is it Mbare or Highfield?"
+ },
+ {
+  "id": "sn0031",
+  "theme": 0,
+  "text": "Ndinogara muKuwadzana Phase Three pedyo netsime repombi.",
+  "en": "I live in Kuwadzana Phase Three near the community borehole."
+ },
+ {
+  "id": "sn0032",
+  "theme": 0,
+  "text": "Iye zvino ndiri kufona ndichibva kuChitungwiza Unit L.",
+  "en": "Right now I am calling from Chitungwiza Unit L."
+ },
+ {
+  "id": "sn0033",
+  "theme": 0,
+  "text": "Tiri kugara kuMabvuku pedyo nechiteshi chemabhazi ichocho.",
+  "en": "We are living in Mabvuku near that bus terminus."
+ },
+ {
+  "id": "sn0034",
+  "theme": 0,
+  "text": "Pamba pedu pari kuWarren Park D pedyo nekiriniki.",
+  "en": "Our house is in Warren Park D near the clinic."
+ },
+ {
+  "id": "sn0035",
+  "theme": 0,
+  "text": "Maita basa zvikuru, tapedza kunyora mashoko enyu ose.",
+  "en": "Thank you very much, we have finished recording all your details."
+ },
+ {
+  "id": "sn0036",
+  "theme": 0,
+  "text": "Chiremba vachakufonerai munguva shoma inotevera iyi nhasi.",
+  "en": "The doctor will call you back shortly today."
+ },
+ {
+  "id": "sn0037",
+  "theme": 0,
+  "text": "Tinotenda nekufona, muve nezuva rakanaka uye rakaropafadzwa.",
+  "en": "Thank you for calling, have a wonderful and blessed day."
+ },
+ {
+  "id": "sn0038",
+  "theme": 0,
+  "text": "Kana muine zvimwe zvinonetsa, musazeza kutifonera zvakare.",
+  "en": "If you have any other concerns, do not hesitate to call us again."
+ },
+ {
+  "id": "sn0039",
+  "theme": 0,
+  "text": "Zvakanaka Farai, tinovimba muchakurumidza kunzwa zviri nani.",
+  "en": "All right Farai, we hope you feel better very soon."
+ },
+ {
+  "id": "sn0040",
+  "theme": 0,
+  "text": "Maita henyu basa, chisarai zvakanaka muve neusiku hwakanaka.",
+  "en": "Thank you very much, goodbye and have a good night."
+ },
+ {
+  "id": "sn0041",
+  "theme": 1,
+  "text": "Mwana wangu ari kupisa muviri zvakanyanya kubva nezuro usiku.",
+  "en": "My child has a very high fever since last night."
+ },
+ {
+  "id": "sn0042",
+  "theme": 1,
+  "text": "Ndiri kungonzwa kupisa muviri nekudedera zvisina kumboitika.",
+  "en": "I'm just feeling feverish and shivering like never before."
+ },
+ {
+  "id": "sn0043",
+  "theme": 1,
+  "text": "Musoro wangu uri kutema zvakaoma kubva mangwanani anhasi.",
+  "en": "My head is throbbing badly since this morning."
+ },
+ {
+  "id": "sn0044",
+  "theme": 1,
+  "text": "Ndiri kutemwa nemusoro kuseri kwemaziso, handisi kukwanisa kutarisa chiedza.",
+  "en": "I have a headache behind my eyes, I cannot bear looking at light."
+ },
+ {
+  "id": "sn0045",
+  "theme": 1,
+  "text": "Ndine chikosoro chakaoma chisingadi kupera kwemavhiki maviri ikozvino.",
+  "en": "I have a dry cough that won't go away for two weeks now."
+ },
+ {
+  "id": "sn0046",
+  "theme": 1,
+  "text": "Chifuva changu chiri kukurukuta uye ndiri kukosora madzihwa akasviba.",
+  "en": "My chest is rattling and I am coughing up dark phlegm."
+ },
+ {
+  "id": "sn0047",
+  "theme": 1,
+  "text": "Mwana ari kuita manyoka emvura-mvura, aenda kashanu nhasi.",
+  "en": "The child has watery diarrhoea, he has gone five times today."
+ },
+ {
+  "id": "sn0048",
+  "theme": 1,
+  "text": "Kubva manheru ndiri kungomhanya kuchimbuzi nekuda kwemanyoka.",
+  "en": "Since evening I have just been running to the toilet due to diarrhoea."
+ },
+ {
+  "id": "sn0049",
+  "theme": 1,
+  "text": "Handisi kukwanisa kuchengeta kana mvura mumuromo, ndiri kungorutsa chete.",
+  "en": "I cannot even keep water down, I'm just vomiting."
+ },
+ {
+  "id": "sn0050",
+  "theme": 1,
+  "text": "Mwana ari kurutsa mukaka wese wandiri kumupa nhasi.",
+  "en": "The baby is throwing up all the milk I give him today."
+ },
+ {
+  "id": "sn0051",
+  "theme": 1,
+  "text": "Ndabuda mapundu matsvuku anovava muviri wese kubva nezuro.",
+  "en": "I broke out in red itchy rashes all over my body since yesterday."
+ },
+ {
+  "id": "sn0052",
+  "theme": 1,
+  "text": "Ganda remwana riri kuita tumapundu tudiki tunotyisa pachipfuva.",
+  "en": "The baby's skin has scary small rashes on the chest."
+ },
+ {
+  "id": "sn0053",
+  "theme": 1,
+  "text": "Ndine pamuviri pemwedzi mishanu asi dumbu riri kurwadza zvakanyanya.",
+  "en": "I am five months pregnant but my stomach is hurting severely."
+ },
+ {
+  "id": "sn0054",
+  "theme": 1,
+  "text": "Ndine mimba yemwedzi misere uye gumbo rangu riri kuzvimba.",
+  "en": "I am eight months pregnant and my leg is swelling."
+ },
+ {
+  "id": "sn0055",
+  "theme": 1,
+  "text": "Ndine pamuviri, ndabva ndatanga kubuda katsvina kweropa nhasi.",
+  "en": "I am pregnant, and I've started spotting blood today."
+ },
+ {
+  "id": "sn0056",
+  "theme": 1,
+  "text": "Dumbu rangu riri kurwadza pazasi zvekuti handisi kukwanisa kufamba.",
+  "en": "My lower stomach is hurting so much that I cannot walk."
+ },
+ {
+  "id": "sn0057",
+  "theme": 1,
+  "text": "Mwana ari kuchema achibata dumbu, anenge ari kudzimbikana.",
+  "en": "The baby is crying while clutching his tummy, he seems in agony."
+ },
+ {
+  "id": "sn0058",
+  "theme": 1,
+  "text": "Musana wangu uri kurwadza zvekutadza kusimuka pamubhedha.",
+  "en": "My back hurts so much I cannot even get out of bed."
+ },
+ {
+  "id": "sn0059",
+  "theme": 1,
+  "text": "Majoini ese emuviri ari kurwadza, handikwanisi kana kusimudza maoko.",
+  "en": "All my joints are aching, I cannot even raise my arms."
+ },
+ {
+  "id": "sn0060",
+  "theme": 1,
+  "text": "Huro yangu iri kurwadza zvekuti handisi kukwanisa kumedza mate.",
+  "en": "My throat hurts so badly that I cannot even swallow saliva."
+ },
+ {
+  "id": "sn0061",
+  "theme": 1,
+  "text": "Mwana wangu haasi kuseka kana kutamba, ari kungorara chete.",
+  "en": "My child isn't laughing or playing, she's just sleeping all the time."
+ },
+ {
+  "id": "sn0062",
+  "theme": 1,
+  "text": "Mwana aramba kuyamwa mukaka kubva makuseni anhasi, anongochema chete.",
+  "en": "The baby has refused to breastfeed since this morning, he just cries."
+ },
+ {
+  "id": "sn0063",
+  "theme": 1,
+  "text": "Ziso remwana riri kubuda hurwa tsvuku zvekuti harivhuriki.",
+  "en": "The child's eye is producing yellowish discharge so it cannot open."
+ },
+ {
+  "id": "sn0064",
+  "theme": 1,
+  "text": "Ndiri kuita dzungu guru pandinomira, ndinonzwa kuda kupera simba.",
+  "en": "I am having severe dizziness when I stand up, I feel like fainting."
+ },
+ {
+  "id": "sn0065",
+  "theme": 1,
+  "text": "Muviri wese unongonzwa kuneta zvisina tsarukano kubva svondo rapera.",
+  "en": "My entire body just feels unusually fatigued since last week."
+ },
+ {
+  "id": "sn0066",
+  "theme": 1,
+  "text": "Zino rangu riri kundibvoora zvekuti dama rose razvimba.",
+  "en": "My tooth is throbbing painfully to the point that my whole cheek is swollen."
+ },
+ {
+  "id": "sn0067",
+  "theme": 1,
+  "text": "Nzeve yangu yekurudyi iri kubuda mvura inonhuwa zvikuru.",
+  "en": "My right ear is discharging fluid that smells really bad."
+ },
+ {
+  "id": "sn0068",
+  "theme": 1,
+  "text": "Ndiri kutadza kufema zvakanaka, zvikuru sei pandinenge ndarara pasi.",
+  "en": "I am failing to breathe properly, especially when I lie down."
+ },
+ {
+  "id": "sn0069",
+  "theme": 1,
+  "text": "Pandinokosora ndinonzwa chifuva changu chichibaya semapanga chaiwo.",
+  "en": "Whenever I cough I feel sharp pains stabbing my chest like knives."
+ },
+ {
+  "id": "sn0070",
+  "theme": 1,
+  "text": "Gumbo rangu reruboshwe razvimba uye riri kupisa zvikuru.",
+  "en": "My left leg has swollen up and it feels very hot."
+ },
+ {
+  "id": "sn0071",
+  "theme": 1,
+  "text": "Ndanzwa kuda kurutsa kubva mangwanani, zvekudya zvose zviri kuramba.",
+  "en": "I have felt nauseous since morning, my stomach is rejecting all food."
+ },
+ {
+  "id": "sn0072",
+  "theme": 1,
+  "text": "Mwana ari kukosora zvekutosvika pakurutsa chikafu chaadya.",
+  "en": "The child is coughing to the extent of throwing up his food."
+ },
+ {
+  "id": "sn0073",
+  "theme": 1,
+  "text": "Ndiri kunzwa chiveve muruoko rwangu rwekuruboshwe kubva nezuro.",
+  "en": "I have been feeling numbness in my left arm since yesterday."
+ },
+ {
+  "id": "sn0074",
+  "theme": 1,
+  "text": "Mwana wangu ane chikosoro chinorira sembwa usiku hwese.",
+  "en": "My child has a barking cough that sounds like a dog all night."
+ },
+ {
+  "id": "sn0075",
+  "theme": 1,
+  "text": "Ndine ronda pagumbo rangu risingapoli, riri kungoramba richitota chete.",
+  "en": "I have a sore on my leg that doesn't heal, it just stays wet."
+ },
+ {
+  "id": "sn0076",
+  "theme": 1,
+  "text": "Ndiri kunzwa kurwadziwa padivi pechiuno pandinoenda kuchimbuzi kundoita weti.",
+  "en": "I am feeling pain on my flank whenever I go to pass urine."
+ },
+ {
+  "id": "sn0077",
+  "theme": 1,
+  "text": "Weti yangu yashanduka ruvara, yave kubuda yakatsvuka seropa.",
+  "en": "My urine has changed colour, it is coming out red like blood."
+ },
+ {
+  "id": "sn0078",
+  "theme": 1,
+  "text": "Mwana wangu ari kufemera pamusoro-soro nenzira iri kutyisa chaizvo.",
+  "en": "My child is breathing very rapidly in a very frightening way."
+ },
+ {
+  "id": "sn0079",
+  "theme": 1,
+  "text": "Ndine pamuviri, ndiri kunzwa musoro kutema zvakanyanya nezvipeneti mumaziso.",
+  "en": "I am pregnant, having a severe headache and seeing flashing spots."
+ },
+ {
+  "id": "sn0080",
+  "theme": 1,
+  "text": "Muviri wangu uri kudzimaidza, handisi kukwanisa kana kubata basa.",
+  "en": "My whole body is aching with dull pain, I can't even do chores."
+ },
+ {
+  "id": "sn0081",
+  "theme": 2,
+  "text": "Zviratidzo izvi zvave nenguva yakadii zvichikunetsai?",
+  "en": "How long have these symptoms been bothering you?"
+ },
+ {
+  "id": "sn0082",
+  "theme": 2,
+  "text": "Zvakatanga riini chaizvo, nhasi here kana kuti kare?",
+  "en": "When exactly did this start, today or earlier?"
+ },
+ {
+  "id": "sn0083",
+  "theme": 2,
+  "text": "Pari kurwadza chaizvo pamuviri ndepapi?",
+  "en": "Where exactly on your body is it hurting?"
+ },
+ {
+  "id": "sn0084",
+  "theme": 2,
+  "text": "Marwadzo acho akasimba zvakadii pachikero chebasa kusvika pagumi?",
+  "en": "How severe is the pain on a scale from one to ten?"
+ },
+ {
+  "id": "sn0085",
+  "theme": 2,
+  "text": "Uri kukwanisa kufema zvakanaka here pasina dambudziko?",
+  "en": "Are you able to breathe properly without any difficulty?"
+ },
+ {
+  "id": "sn0086",
+  "theme": 2,
+  "text": "Pane ropa riri kubuda here pamhino kana mukanwa?",
+  "en": "Is there any blood coming out from your nose or mouth?"
+ },
+ {
+  "id": "sn0087",
+  "theme": 2,
+  "text": "Kune mushonga wamakambonwa here kubva zvazvatanga?",
+  "en": "Is there any medicine you took since this started?"
+ },
+ {
+  "id": "sn0088",
+  "theme": 2,
+  "text": "Chirwere ichi chave nemazuva mangani chichikubatai?",
+  "en": "How many days has this illness been affecting you?"
+ },
+ {
+  "id": "sn0089",
+  "theme": 2,
+  "text": "Kurwadziwa kwacho kunoramba kuripo here kana kuti kunombomira?",
+  "en": "Is the pain constant or does it come and go?"
+ },
+ {
+  "id": "sn0090",
+  "theme": 2,
+  "text": "Muchipfuva mako muri kurwadza here paunenge uchifema?",
+  "en": "Is your chest hurting when you breathe?"
+ },
+ {
+  "id": "sn0091",
+  "theme": 2,
+  "text": "Pane piritsi ramainwa here semaparacetamol kana chimwewo?",
+  "en": "Is there a tablet you took, like paracetamol or something else?"
+ },
+ {
+  "id": "sn0092",
+  "theme": 2,
+  "text": "Ropa racho riri kubuda rakawanda here kana kuti idonhwe chete?",
+  "en": "Is there a lot of blood coming out or just a drop?"
+ },
+ {
+  "id": "sn0093",
+  "theme": 2,
+  "text": "Dambudziko iri riri kukonzera musoro kutemwa zvakanyanya here?",
+  "en": "Is this problem causing you a severe headache?"
+ },
+ {
+  "id": "sn0094",
+  "theme": 2,
+  "text": "Uri kunzwa kutonhorwa kana kupisa kwakanyanya pamuviri here?",
+  "en": "Are you feeling chills or a high fever in your body?"
+ },
+ {
+  "id": "sn0095",
+  "theme": 2,
+  "text": "Ndeipi nzvimbo yemudumbu iri kunyanya kurwadza?",
+  "en": "Which part of the stomach is hurting the most?"
+ },
+ {
+  "id": "sn0096",
+  "theme": 2,
+  "text": "Kukosora kwako kune zvidzihwa zvine ropa mukati here?",
+  "en": "Does your cough have mucus with blood in it?"
+ },
+ {
+  "id": "sn0097",
+  "theme": 2,
+  "text": "Pane imwe nzvimbo iri kuzvimba pamuviri here?",
+  "en": "Is there any other area swelling on your body?"
+ },
+ {
+  "id": "sn0098",
+  "theme": 2,
+  "text": "Makambozama kutora mushonga wechivanhu kana wekuchitoro here?",
+  "en": "Did you try taking traditional remedies or over-the-counter medicine?"
+ },
+ {
+  "id": "sn0099",
+  "theme": 2,
+  "text": "Uri kukwanisa kufamba zvakanaka here nemarwadzo iwayo?",
+  "en": "Are you able to walk properly with that pain?"
+ },
+ {
+  "id": "sn0100",
+  "theme": 2,
+  "text": "Mweya uri kumbokuperevedza here paunenge wakamira kana kufamba?",
+  "en": "Are you running short of breath when standing or walking?"
+ },
+ {
+  "id": "sn0101",
+  "theme": 2,
+  "text": "Pawakazviona kekutanga, zvakangoerekana zvaitika here kana zvishoma nezvishoma?",
+  "en": "When you first noticed it, was it sudden or gradual?"
+ },
+ {
+  "id": "sn0102",
+  "theme": 2,
+  "text": "Wamboita manyoka ane ropa mukati mazuva ano here?",
+  "en": "Have you had diarrhea with blood recently?"
+ },
+ {
+  "id": "sn0103",
+  "theme": 2,
+  "text": "Muviri wose uri kurwadza here kana kuti igumbo chete?",
+  "en": "Is the whole body aching or is it just the leg?"
+ },
+ {
+  "id": "sn0104",
+  "theme": 2,
+  "text": "Kune zvimwe zviratidzo zvitsva zviri kuoneka here nhasi?",
+  "en": "Are there any new symptoms appearing today?"
+ },
+ {
+  "id": "sn0105",
+  "theme": 2,
+  "text": "Uri kunzwa dzungu kana kuti kuda kudonha here?",
+  "en": "Are you feeling dizzy or like you might faint?"
+ },
+ {
+  "id": "sn0106",
+  "theme": 2,
+  "text": "Mushonga wamakatora wambobatsira zvishoma here kana kuti hapana?",
+  "en": "Did the medicine you took help a little bit or not at all?"
+ },
+ {
+  "id": "sn0107",
+  "theme": 2,
+  "text": "Kurwadza kwacho kuri kukuita kuti utadze kurara husiku?",
+  "en": "Is the pain keeping you from sleeping at night?"
+ },
+ {
+  "id": "sn0108",
+  "theme": 2,
+  "text": "Marwadzo acho ari mudumbu chete here kana kuti nekumusana?",
+  "en": "Is the pain only in the stomach or in the back as well?"
+ },
+ {
+  "id": "sn0109",
+  "theme": 2,
+  "text": "Uri kurutsa here, uye pane ropa parutsiro rwacho?",
+  "en": "Are you vomiting, and is there any blood in the vomit?"
+ },
+ {
+  "id": "sn0110",
+  "theme": 2,
+  "text": "Pane nguva yaunonzwa chipfuva chichirira kana uchifema?",
+  "en": "Is there a time you hear wheezing in your chest when breathing?"
+ },
+ {
+  "id": "sn0111",
+  "theme": 2,
+  "text": "Ko pane mushonga wechirwere chiripo chauri kumwa mazuva ose?",
+  "en": "Are there any regular medications for existing conditions you take daily?"
+ },
+ {
+  "id": "sn0112",
+  "theme": 2,
+  "text": "Zvakakura zvakadii, zvinokutadzisa here kuita mabasa epamba?",
+  "en": "How bad is it, does it prevent you from doing household chores?"
+ },
+ {
+  "id": "sn0113",
+  "theme": 2,
+  "text": "Zvave nemavhiki mangani kana maawa mangani zvichinetseka?",
+  "en": "How many weeks or how many hours has it been bothering you?"
+ },
+ {
+  "id": "sn0114",
+  "theme": 2,
+  "text": "Uri kunzwa kupisa muchipfuva kana pahuro here?",
+  "en": "Are you feeling a burning sensation in the chest or throat?"
+ },
+ {
+  "id": "sn0115",
+  "theme": 2,
+  "text": "Pane ronda riri kubuda ropa kana mvura here?",
+  "en": "Is there an open wound discharging blood or fluid?"
+ },
+ {
+  "id": "sn0116",
+  "theme": 2,
+  "text": "Wakamboshanyira imwe kiriniki kana chiremba nekuda kwechinetso ichi?",
+  "en": "Did you visit another clinic or doctor for this issue?"
+ },
+ {
+  "id": "sn0117",
+  "theme": 2,
+  "text": "Kurwadza uku kwakafanana nekubayiwa nebanga here kana kupfura?",
+  "en": "Is this pain sharp like a stabbing knife or throbbing?"
+ },
+ {
+  "id": "sn0118",
+  "theme": 2,
+  "text": "Uri kunetseka kumedza zvokudya kana mvura here?",
+  "en": "Are you having trouble swallowing food or liquids?"
+ },
+ {
+  "id": "sn0119",
+  "theme": 2,
+  "text": "Ropa racho riri kubuda pose paunoenda kuchimbuzi here?",
+  "en": "Is blood coming out whenever you use the toilet?"
+ },
+ {
+  "id": "sn0120",
+  "theme": 2,
+  "text": "Makatora mushonga unonzi chii uye maunwa nguvai nhasi?",
+  "en": "What is the name of the medicine you took and at what time today?"
+ },
+ {
+  "id": "sn0121",
+  "theme": 3,
+  "text": "Imwai mapiritsi aya kaviri pazuva mushure mekudya.",
+  "en": "Take these pills twice a day after eating."
+ },
+ {
+  "id": "sn0122",
+  "theme": 3,
+  "text": "Munofanira kunwa mvura yakawanda zuva rese nhasi.",
+  "en": "You need to drink plenty of water all day today."
+ },
+ {
+  "id": "sn0123",
+  "theme": 3,
+  "text": "Mishonga iyi inonwiwa mangwanani manheru mushure mechikafu.",
+  "en": "These medicines are taken in the morning and evening after meals."
+ },
+ {
+  "id": "sn0124",
+  "theme": 3,
+  "text": "Musanwe mapiritsi aya mudumbu musina chinhu zvachose.",
+  "en": "Do not take these pills on an empty stomach at all."
+ },
+ {
+  "id": "sn0125",
+  "theme": 3,
+  "text": "Rambai muchinwa mvura inodziya nezvidimbu zvemandimu.",
+  "en": "Keep drinking warm water with lemon slices."
+ },
+ {
+  "id": "sn0126",
+  "theme": 3,
+  "text": "Pedzisai kosi yese yemishonga kunyangwe manzwa nani.",
+  "en": "Finish the entire course of medicine even if you feel better."
+ },
+ {
+  "id": "sn0127",
+  "theme": 3,
+  "text": "Zororai zvakanaka pamubhedha musaita mabasa anorema nhasi.",
+  "en": "Rest properly in bed and avoid doing heavy chores today."
+ },
+ {
+  "id": "sn0128",
+  "theme": 3,
+  "text": "Kumbirai mumwe munhu akubatsirei nekuti munoda kuzorora zvakakwana.",
+  "en": "Ask someone to help you because you need sufficient rest."
+ },
+ {
+  "id": "sn0129",
+  "theme": 3,
+  "text": "Musabva pamubhedha kusvikira musoro wamborega kutema zvakanyanya.",
+  "en": "Do not get out of bed until the headache stops throbbing so badly."
+ },
+ {
+  "id": "sn0130",
+  "theme": 3,
+  "text": "Muviri wenyu unoda zororo guru kuti mishonga ishande.",
+  "en": "Your body needs plenty of rest for the medication to work."
+ },
+ {
+  "id": "sn0131",
+  "theme": 3,
+  "text": "Zviri nani muuye kukiriniki pano mangwana mangwanani.",
+  "en": "It is better that you come to the clinic here tomorrow morning."
+ },
+ {
+  "id": "sn0132",
+  "theme": 3,
+  "text": "Mukasanzwa zviri nani manheru ano, chiuyai zvakananga kukiriniki.",
+  "en": "If you don't feel better this evening, just come directly to the clinic."
+ },
+ {
+  "id": "sn0133",
+  "theme": 3,
+  "text": "Kiriniki inovhurwa nenguva dza eight mangwanani musanonoke kusvika.",
+  "en": "The clinic opens at eight in the morning, do not arrive late."
+ },
+ {
+  "id": "sn0134",
+  "theme": 3,
+  "text": "Uyai nebhuku renyu rehutano nemishonga yamuri kunwa.",
+  "en": "Bring your medical book and the medication you are taking."
+ },
+ {
+  "id": "sn0135",
+  "theme": 3,
+  "text": "Chiuya timboongorora BP yenyu nekuti yakambokwira svondo rapera.",
+  "en": "Come so we can check your blood pressure because it rose last week."
+ },
+ {
+  "id": "sn0136",
+  "theme": 3,
+  "text": "Kana zvikaramba zvakadaro svikai pano chiremba amboona mwana.",
+  "en": "If it stays like that, come over so the doctor can examine the child."
+ },
+ {
+  "id": "sn0137",
+  "theme": 3,
+  "text": "Taura nemukoti wapa reception paunosvika pagedhi.",
+  "en": "Talk to the nurse at reception when you get to the gate."
+ },
+ {
+  "id": "sn0138",
+  "theme": 3,
+  "text": "Chimbidzai kuenda kuchipatara chikuru izvozvi pasina kumirira.",
+  "en": "Hurry to the main hospital right now without waiting."
+ },
+ {
+  "id": "sn0139",
+  "theme": 3,
+  "text": "Fonerai amburenzi nekukurumidza nekuti munhu uyu ari kupera simba.",
+  "en": "Call an ambulance immediately because this person is losing strength."
+ },
+ {
+  "id": "sn0140",
+  "theme": 3,
+  "text": "Nyaya iyoyo yatoda chiremba wepa Parirenyatwa kana Sally Mugabe.",
+  "en": "That issue now requires a doctor at Parirenyatwa or Sally Mugabe Hospital."
+ },
+ {
+  "id": "sn0141",
+  "theme": 3,
+  "text": "Musamirire mangwana, endai kuchipatara che emergency izvozvi.",
+  "en": "Do not wait for tomorrow, go to the emergency hospital right now."
+ },
+ {
+  "id": "sn0142",
+  "theme": 3,
+  "text": "Dana amburenzi ye MARS kana ye kanzuru ipapo ipapo.",
+  "en": "Call a MARS or council ambulance straight away."
+ },
+ {
+  "id": "sn0143",
+  "theme": 3,
+  "text": "Mamiriro ezvinhu anoda motokari inomhanya kuchipatara pakarepo.",
+  "en": "The situation requires a car to rush to the hospital immediately."
+ },
+ {
+  "id": "sn0144",
+  "theme": 3,
+  "text": "Kana akapera mweya, danai amburenzi nekukasika chaizvo.",
+  "en": "If their breath cuts out, call an ambulance very urgently."
+ },
+ {
+  "id": "sn0145",
+  "theme": 3,
+  "text": "Kupisa kwemuviri kwakwira zvakadii kubva makuseni nhasi?",
+  "en": "How high has the fever risen since this morning?"
+ },
+ {
+  "id": "sn0146",
+  "theme": 3,
+  "text": "Mwana ari kukwanisa kunwa mukaka zvakanaka here?",
+  "en": "Is the child able to drink milk properly?"
+ },
+ {
+  "id": "sn0147",
+  "theme": 3,
+  "text": "Kana muchinzwa dzungu rakanyanya, garai pasi pakarepo.",
+  "en": "If you are feeling very dizzy, sit down immediately."
+ },
+ {
+  "id": "sn0148",
+  "theme": 3,
+  "text": "Musatenge mishonga yemukorobha musina kunyorerwa nachiremba.",
+  "en": "Do not buy street-vended drugs without a doctor's prescription."
+ },
+ {
+  "id": "sn0149",
+  "theme": 3,
+  "text": "Mukarutsa mushonga mumaminitsi mashoma, taurai nesu zvakare.",
+  "en": "If you throw up the medicine within a few minutes, talk to us again."
+ },
+ {
+  "id": "sn0150",
+  "theme": 3,
+  "text": "Pimwai tembiricha yacho mozotiudza kuti yapera here.",
+  "en": "Get the temperature taken and then let us know if it has dropped."
+ },
+ {
+  "id": "sn0151",
+  "theme": 3,
+  "text": "Kana marwadzo emudumbu akaoma zvakanyanya, huyai tiende kumadhokotera.",
+  "en": "If the stomach cramps become severe, come so we can see the doctors."
+ },
+ {
+  "id": "sn0152",
+  "theme": 3,
+  "text": "Musarege murwere achishaya mvura, mupei ORS zvishoma nezvishoma.",
+  "en": "Do not let the patient dehydrate, give them ORS sips bit by bit."
+ },
+ {
+  "id": "sn0153",
+  "theme": 3,
+  "text": "Rambai makaisa jira rinotonhora pahuma kana vachipisa.",
+  "en": "Keep applying a cool damp cloth to the forehead if they are hot."
+ },
+ {
+  "id": "sn0154",
+  "theme": 3,
+  "text": "Ndapota fona zvakare kana paine zvachinja pautano hwavo.",
+  "en": "Please call back if there is any change in their condition."
+ },
+ {
+  "id": "sn0155",
+  "theme": 3,
+  "text": "Uyai nemwana tidzore chirwere ichi chisati chakura.",
+  "en": "Bring the child so we can treat this illness before it worsens."
+ },
+ {
+  "id": "sn0156",
+  "theme": 3,
+  "text": "Endai ku casualty pachezvapo nekuti mweya uri kutadza kubuda.",
+  "en": "Head to casualty straight away because breathing is becoming obstructed."
+ },
+ {
+  "id": "sn0157",
+  "theme": 3,
+  "text": "Tora mapiritsi maviri manheru ega ega usati warara.",
+  "en": "Take two tablets every night before you sleep."
+ },
+ {
+  "id": "sn0158",
+  "theme": 3,
+  "text": "Kumbira munhu ari pedyo akutyaire motokari uende kukiriniki.",
+  "en": "Ask someone nearby to drive you over to the clinic."
+ },
+ {
+  "id": "sn0159",
+  "theme": 3,
+  "text": "Musanwe doro zvachose pamunenge muchipedza mushonga uyu.",
+  "en": "Do not drink alcohol at all while you are completing this medication."
+ },
+ {
+  "id": "sn0160",
+  "theme": 3,
+  "text": "Tiri pano kukubatsirai saka musazeza kufona zvakare.",
+  "en": "We are here to assist you, so do not hesitate to call again."
+ },
+ {
+  "id": "sn0161",
+  "theme": 4,
+  "text": "Ndinoda kubhuka nguva yekuona chiremba musi weChipiri mangwanani.",
+  "en": "I would like to book an appointment to see the doctor on Tuesday morning."
+ },
+ {
+  "id": "sn0162",
+  "theme": 4,
+  "text": "Tine nzvimbo yakasununguka naChipiri naChitatu nguva dzechigumi mangwanani.",
+  "en": "We have an open slot on Tuesday and Wednesday at ten in the morning."
+ },
+ {
+  "id": "sn0163",
+  "theme": 4,
+  "text": "Ndinogona kusudurudza musi wekubatwa kwangu kuenda paChishanu here?",
+  "en": "Can I postpone my appointment date to Friday?"
+ },
+ {
+  "id": "sn0164",
+  "theme": 4,
+  "text": "Mwana ari kurwara uyu ane makore mangani ekuberekwa?",
+  "en": "How old is this child who is sick?"
+ },
+ {
+  "id": "sn0165",
+  "theme": 4,
+  "text": "Mwana wacho ane makore matatu nemwedzi mishanu chete.",
+  "en": "The child is only three years and five months old."
+ },
+ {
+  "id": "sn0166",
+  "theme": 4,
+  "text": "Nhamba dzenyu dzenhare ndi ziro, nomwe, nomwe, maviri, shanu, pfumbamwe?",
+  "en": "Is your phone number zero, seven, seven, two, five, nine?"
+ },
+ {
+  "id": "sn0167",
+  "theme": 4,
+  "text": "Ehe, nhamba yangu inopera na ziro, sere, nhatu, sere.",
+  "en": "Yes, my number ends with zero, eight, three, eight."
+ },
+ {
+  "id": "sn0168",
+  "theme": 4,
+  "text": "Uchanwa mapiritsi maviri aya katatu pazuva mushure mekudya.",
+  "en": "You will take these two pills three times a day after meals."
+ },
+ {
+  "id": "sn0169",
+  "theme": 4,
+  "text": "Ndinofanira kunwa maspuni maviri emushonga uyu manheru oga oga?",
+  "en": "Should I take two spoons of this medicine every evening?"
+ },
+ {
+  "id": "sn0170",
+  "theme": 4,
+  "text": "Chiremba vanoda kukuonai musi weChina nenguva dzechigumi nehafu mangwanani.",
+  "en": "The doctor wants to see you on Thursday at half past ten in the morning."
+ },
+ {
+  "id": "sn0171",
+  "theme": 4,
+  "text": "Handisi kukwanisa kuuya neMuvhuro, ndingauye neMugovera mangwanani here?",
+  "en": "I cannot come on Monday, can I come on Saturday morning?"
+ },
+ {
+  "id": "sn0172",
+  "theme": 4,
+  "text": "Ndinokumbirawo mundiudze zera renyu chairo nemusi wamakaberekwa.",
+  "en": "Please tell me your exact age and date of birth."
+ },
+ {
+  "id": "sn0173",
+  "theme": 4,
+  "text": "Ini ndiri munhu mukuru ane makore makumi mana nematanhatu.",
+  "en": "I am an adult who is forty-six years old."
+ },
+ {
+  "id": "sn0174",
+  "theme": 4,
+  "text": "Mushonga wemvura uyu ndinopa mwana miririta shanu pazuva?",
+  "en": "Do I give the child five milliliters of this liquid medicine per day?"
+ },
+ {
+  "id": "sn0175",
+  "theme": 4,
+  "text": "Mabhuka musi wegumi nemana muna Kubvumbi kumaawa maviri masikati.",
+  "en": "You booked for the fourteenth of April at two o'clock in the afternoon."
+ },
+ {
+  "id": "sn0176",
+  "theme": 4,
+  "text": "Ndinogona kunonoka nemaminitsi gumi nemashanu nekuda kwemotokari dzinonoka?",
+  "en": "Can I be fifteen minutes late because of slow traffic?"
+ },
+ {
+  "id": "sn0177",
+  "theme": 4,
+  "text": "Hapana dambudziko, chiremba vanenge vachiripo kusvika nenguva dzaana.",
+  "en": "No problem, the doctor will still be available until four o'clock."
+ },
+ {
+  "id": "sn0178",
+  "theme": 4,
+  "text": "Ndiri kudzima nguva yangu yemusi weSvondo nekuti ndiri kufamba.",
+  "en": "I am cancelling my appointment for Sunday because I am travelling."
+ },
+ {
+  "id": "sn0179",
+  "theme": 4,
+  "text": "Titume meseji panhamba inoti ziro, nomwe, chimwe, zvina here?",
+  "en": "Should we send an SMS to the number zero, seven, one, four?"
+ },
+ {
+  "id": "sn0180",
+  "theme": 4,
+  "text": "Musi wegumi neshanu muna Chivabvu ndiko kuchiri nani kwandiri.",
+  "en": "The fifteenth of May is much better for me."
+ },
+ {
+  "id": "sn0181",
+  "theme": 4,
+  "text": "Tora piritsi rimwe chete kamwe chete pazuva mangwanani oga oga.",
+  "en": "Take just one pill once a day every single morning."
+ },
+ {
+  "id": "sn0182",
+  "theme": 4,
+  "text": "Ndinofanira kudzoka kukiriniki mushure memazuva manomwe kana gumi?",
+  "en": "Should I return to the clinic after seven or ten days?"
+ },
+ {
+  "id": "sn0183",
+  "theme": 4,
+  "text": "Dzokai pano mushure memavhiki maviri chaiwo nguva dzegumi nembiri masikati.",
+  "en": "Return here after exactly two weeks at twelve o'clock noon."
+ },
+ {
+  "id": "sn0184",
+  "theme": 4,
+  "text": "Nguva dzesere mangwanani ndinenge ndiri kubasa, ndingauye masikati here?",
+  "en": "At eight in the morning I will be at work, can I come in the afternoon?"
+ },
+ {
+  "id": "sn0185",
+  "theme": 4,
+  "text": "Svondo rinouya musi weChitatu nenguva dzepfumbamwe mangwanani kune mukana.",
+  "en": "Next week on Wednesday at nine in the morning there is an opening."
+ },
+ {
+  "id": "sn0186",
+  "theme": 4,
+  "text": "Zvakanaka, ndichauya musi iwoyo nenguva dzegumi neimwe pasina kutadza.",
+  "en": "Alright, I will come on that day at eleven o'clock without fail."
+ },
+ {
+  "id": "sn0187",
+  "theme": 4,
+  "text": "Mishonga iyi ndinonwa kwemazuva mashanu chete here kana manomwe?",
+  "en": "Do I take these medicines for only five days or seven?"
+ },
+ {
+  "id": "sn0188",
+  "theme": 4,
+  "text": "Nwa mishonga iyi kwemazuva gumi akatevedzana usina kumbomira.",
+  "en": "Drink these medicines for ten consecutive days without stopping."
+ },
+ {
+  "id": "sn0189",
+  "theme": 4,
+  "text": "Mwanasikana wangu ane makore gumi nerimwe chete ari kurwara.",
+  "en": "My eleven-year-old daughter is feeling unwell."
+ },
+ {
+  "id": "sn0190",
+  "theme": 4,
+  "text": "Takunyoresai musi weMuvhuro unouya kumaawa matatu nehafu masikati.",
+  "en": "We have registered you for next Monday at half past three in the afternoon."
+ },
+ {
+  "id": "sn0191",
+  "theme": 4,
+  "text": "Nhamba yangu itsva ndi ziro, nomwe, sere, matatu, pfumbamwe.",
+  "en": "My new phone number is zero, seven, eight, three, nine."
+ },
+ {
+  "id": "sn0192",
+  "theme": 4,
+  "text": "Ndinofanira kusvika maawa maviri nguva yandakapiwa isati yakwana here?",
+  "en": "Should I arrive two hours before my allocated time?"
+ },
+ {
+  "id": "sn0193",
+  "theme": 4,
+  "text": "Svikai maminitsi makumi maviri nguva yeimwe masikati isati yakwana.",
+  "en": "Arrive twenty minutes before one o'clock in the afternoon."
+ },
+ {
+  "id": "sn0194",
+  "theme": 4,
+  "text": "Mugovera uno kiriniki inovhurwa kusvika nenguva dzipi masikati?",
+  "en": "Until what time in the afternoon is the clinic open this Saturday?"
+ },
+ {
+  "id": "sn0195",
+  "theme": 4,
+  "text": "Mugovera tinovhura na hafu pasiti sere tovhara naimwe masikati.",
+  "en": "On Saturday we open at half past eight and close at one in the afternoon."
+ },
+ {
+  "id": "sn0196",
+  "theme": 4,
+  "text": "Ndingachinje zuva rekubata chiremba kuti rive musi weChina mangwanani?",
+  "en": "Can I change the appointment day with the doctor to be Thursday morning?"
+ },
+ {
+  "id": "sn0197",
+  "theme": 4,
+  "text": "Wapedza mapiritsi makumi matatu awakapiwa mwedzi wapfuura uya here?",
+  "en": "Did you finish the thirty pills that you were given last month?"
+ },
+ {
+  "id": "sn0198",
+  "theme": 4,
+  "text": "Kwasara mapiritsi mana chete emusoro wandakambopihwa kare uya.",
+  "en": "There are only four headache pills left from the ones I was given earlier."
+ },
+ {
+  "id": "sn0199",
+  "theme": 4,
+  "text": "Ambuya vane makore makumi manomwe nemasere vachauyawo neni musi weSvondo.",
+  "en": "My seventy-eight-year-old grandmother will also come with me on Sunday."
+ },
+ {
+  "id": "sn0200",
+  "theme": 4,
+  "text": "Tokuonai musi weChipiri nenguva dzepfumbamwe mangwanani pakiriniki yedu.",
+  "en": "We will see you on Tuesday at nine in the morning at our clinic."
+ },
+ {
+  "id": "sn0201",
+  "theme": 5,
+  "text": "Mhoroi, pano paKiriniki yeUtano, ndingakubatsirai nei nhasi?",
+  "en": "Hello, this is Health Clinic, how may I help you today?"
+ },
+ {
+  "id": "sn0202",
+  "theme": 5,
+  "text": "Zvakanaka, mungataura zita nemudandadzo wenyu zvakajeka here?",
+  "en": "Alright, could you please speak your name and address clearly?"
+ },
+ {
+  "id": "sn0203",
+  "theme": 5,
+  "text": "Mhuri yenyu yakambouya kuzovhenekwa gomarara repaworu nhasi?",
+  "en": "Has your family ever come to be screened for cervical cancer today?"
+ },
+ {
+  "id": "sn0204",
+  "theme": 5,
+  "text": "Tinoda kuziva kana muine musoro unotema nenzeve dzinorwadza.",
+  "en": "We want to know if you have a throbbing headache and aching ears."
+ },
+ {
+  "id": "sn0205",
+  "theme": 5,
+  "text": "Munoziva zvipatara zvose zvine maamubhuransi muHarare zvino?",
+  "en": "Do you know all the hospitals that have ambulances in Harare now?"
+ },
+ {
+  "id": "sn0206",
+  "theme": 5,
+  "text": "Chiremba wedu anovheneka zvirwere zvemapfupa nenguva dzechishanu.",
+  "en": "Our doctor examines bone diseases on Friday afternoons."
+ },
+ {
+  "id": "sn0207",
+  "theme": 5,
+  "text": "Svikai panze pedu musati tapinda mumba machembere.",
+  "en": "Arrive outside our facility before we enter the elderly woman's room."
+ },
+ {
+  "id": "sn0208",
+  "theme": 5,
+  "text": "Bhuka mazuva mashanu pamberi pekuti muone chiremba wemazino.",
+  "en": "Book five days ahead before you see the dentist."
+ },
+ {
+  "id": "sn0209",
+  "theme": 5,
+  "text": "Ndokumbirawo munyorere pasi nhamba dzerunhare dzechimbichimbi idzi.",
+  "en": "Please write down these emergency phone numbers."
+ },
+ {
+  "id": "sn0210",
+  "theme": 5,
+  "text": "Mune tsvimborume kana harahwa iri kurwara kumba kwenyu?",
+  "en": "Do you have a bachelor or an old man who is sick at your home?"
+ },
+ {
+  "id": "sn0211",
+  "theme": 5,
+  "text": "Mwana wangu ari kupfipfa nemuviri wese, ari kubvunda nechechando.",
+  "en": "My child has body chills all over and is shivering from the cold."
+ },
+ {
+  "id": "sn0212",
+  "theme": 5,
+  "text": "Ndinonzwa kurwadziwa pamwoyo nendunduma pamberi pemutsipa.",
+  "en": "I feel chest pain and a swelling at the front of my neck."
+ },
+ {
+  "id": "sn0213",
+  "theme": 5,
+  "text": "Mbeva dzakandiruma pamunwe wechikichiki pakati pehusiku dzatya.",
+  "en": "Mice bit me on my pinky finger in the middle of the night out of fear."
+ },
+ {
+  "id": "sn0214",
+  "theme": 5,
+  "text": "Mazino angu ari kudzvimba, ndinoda mushonga wekutsvaira marwadzo.",
+  "en": "My teeth are swelling, I need medicine to wipe away the pain."
+ },
+ {
+  "id": "sn0215",
+  "theme": 5,
+  "text": "Ndiri kushingaira kuuya asi mota yangu yaputsika nemvhura.",
+  "en": "I am trying my best to come but my car broke down in the rain."
+ },
+ {
+  "id": "sn0216",
+  "theme": 5,
+  "text": "Ngaphi patinowana mishonga yemahara pedyo nechiteshi cheresi?",
+  "en": "Where do we get free medicine near the racecourse station?"
+ },
+ {
+  "id": "sn0217",
+  "theme": 5,
+  "text": "Ambuya vangu vakabvunda vachingosvika pakiriniki yakazvimirira iyi.",
+  "en": "My grandmother trembled as soon as she arrived at this private clinic."
+ },
+ {
+  "id": "sn0218",
+  "theme": 5,
+  "text": "Kupfuta kwemuviri wemwana kwaita kuti adzungaire zvakanyanya.",
+  "en": "The child's high fever has made him very dizzy."
+ },
+ {
+  "id": "sn0219",
+  "theme": 5,
+  "text": "Tsamba yechiremba iyi yaenda neing'i yemavara matema.",
+  "en": "This doctor's letter was written with black-colored ink."
+ },
+ {
+  "id": "sn0220",
+  "theme": 5,
+  "text": "Ndinoda kubatsirwa nemuroora wangu ari pakati pekusununuka.",
+  "en": "I need help with my daughter-in-law who is currently in labor."
+ },
+ {
+  "id": "sn0221",
+  "theme": 5,
+  "text": "Svika pahwindo rechechipiri munyore zvinhu zvose pamupanda.",
+  "en": "Go to the second window and write down everything on the wall board."
+ },
+ {
+  "id": "sn0222",
+  "theme": 5,
+  "text": "Mvura zhinji yakakonzera kuti nzira dzese dzivharwe nhasi.",
+  "en": "Heavy rain caused all the access roads to be closed today."
+ },
+ {
+  "id": "sn0223",
+  "theme": 5,
+  "text": "Amai vaMharadze vari kuda pamushonga unopfava kumeso nhasi.",
+  "en": "Mharadze's mother wants a gentle facial medication today."
+ },
+ {
+  "id": "sn0224",
+  "theme": 5,
+  "text": "Ndinotenda chaizvo nezviziviso zvenyu zviri pamhepo nhasi.",
+  "en": "Thank you very much for your announcements on the radio today."
+ },
+ {
+  "id": "sn0225",
+  "theme": 5,
+  "text": "Kutsvukisa kumeso kureva kuti muropa mune chimwe chirwere.",
+  "en": "Facial redness means there is some illness in the blood."
+ },
+ {
+  "id": "sn0226",
+  "theme": 5,
+  "text": "Sekuru vakatsva paruoko vachibika sadza kumusha nezvuro.",
+  "en": "Grandfather burnt his arm while cooking sadza at home last night."
+ },
+ {
+  "id": "sn0227",
+  "theme": 5,
+  "text": "Dzivirirai zvirwere zvinotapuriranwa nekusamba maoko nguva dzose.",
+  "en": "Prevent contagious diseases by washing your hands at all times."
+ },
+ {
+  "id": "sn0228",
+  "theme": 5,
+  "text": "Chimbomirai pazvigaro izvi tisati tashevedza zita renyu.",
+  "en": "Please wait on these seats before we call your name."
+ },
+ {
+  "id": "sn0229",
+  "theme": 5,
+  "text": "Zvakanakisa kuti muuye nevanhu vasingadariki vatatu chete.",
+  "en": "It is best that you come with no more than three people."
+ },
+ {
+  "id": "sn0230",
+  "theme": 5,
+  "text": "Ndokumbira kupfura pano muende pagedhi rechishanu uko.",
+  "en": "Please pass through here and proceed to gate number five over there."
+ },
+ {
+  "id": "sn0231",
+  "theme": 5,
+  "text": "Ungatitaurirawo kana uchipfuta muviri kana kusvosvoreka nemaziso?",
+  "en": "Could you tell us if you have a fever or irritated eyes?"
+ },
+ {
+  "id": "sn0232",
+  "theme": 5,
+  "text": "Nhai chiremba, mushonga wekurutsa uyu unobhadharwa zvakadini?",
+  "en": "Please doctor, how much does this anti-vomiting medication cost?"
+ },
+ {
+  "id": "sn0233",
+  "theme": 5,
+  "text": "Tsangadzi pamwe nemasora zvakazara panze pechipatara chedu.",
+  "en": "Couch grass and weeds are overgrown outside our hospital."
+ },
+ {
+  "id": "sn0234",
+  "theme": 5,
+  "text": "Vanhu vose vanofanira kudzora mufemo vachivhenekwa nemichina.",
+  "en": "Everyone must hold their breath while being scanned by machines."
+ },
+ {
+  "id": "sn0235",
+  "theme": 5,
+  "text": "Zvinhu zvangu zvose zvakarasika patakapinda mumotokari iyoyo.",
+  "en": "All my belongings got lost when we boarded that car."
+ },
+ {
+  "id": "sn0236",
+  "theme": 5,
+  "text": "Inga wani tsvakurudzo yakaratidza kuti hutano huri kuvandudzwa.",
+  "en": "Indeed research showed that healthcare services are being improved."
+ },
+ {
+  "id": "sn0237",
+  "theme": 5,
+  "text": "Mukoti anopfeka nguo dzakachena zvikuru paanoshanda muwachi.",
+  "en": "The nurse wears very clean clothes when working in the ward."
+ },
+ {
+  "id": "sn0238",
+  "theme": 5,
+  "text": "Mwana wenyu anotsvukisa mumaziso here paanenge achipfuta?",
+  "en": "Do your child's eyes turn red when they run a high fever?"
+ },
+ {
+  "id": "sn0239",
+  "theme": 5,
+  "text": "Munoda kuti tipfupise mazuva ekuuya kuzotora mimwe mishonga?",
+  "en": "Do you want us to shorten the intervals for collecting refill medicines?"
+ },
+ {
+  "id": "sn0240",
+  "theme": 5,
+  "text": "Tsvagai mhinduro pamusoro pezvirwere zvose zvakakonzerwa nekusatsvaira.",
+  "en": "Look for answers regarding all diseases caused by poor hygiene."
+ }
+]

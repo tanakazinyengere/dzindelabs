@@ -1,0 +1,1442 @@
+[
+ {
+  "id": "nd0001",
+  "theme": 0,
+  "text": "Salibonani, le emtholampilo wase-Mpilo Hospital, ngingakuphathisa njani lamuhla?",
+  "en": "Hello, this is Mpilo Hospital clinic, how can I help you today?"
+ },
+ {
+  "id": "nd0002",
+  "theme": 0,
+  "text": "Litshona njani, wena ukhulumisa umtholampilo waseLuveve lamuhla.",
+  "en": "Good afternoon, you are speaking to Luveve clinic today."
+ },
+ {
+  "id": "nd0003",
+  "theme": 0,
+  "text": "Siyakwamukela emtholampilo wethu, unjani umhlaba wakho lamuhla?",
+  "en": "Welcome to our clinic, how are you doing today?"
+ },
+ {
+  "id": "nd0004",
+  "theme": 0,
+  "text": "Livukile njani, ungasitshela ukuthi uncedo luphi olufunayo?",
+  "en": "Good morning, can you tell us what help you need?"
+ },
+ {
+  "id": "nd0005",
+  "theme": 0,
+  "text": "Ufuna ukukhuluma ngesiNdebele kumbe ngesiKhiwa phela?",
+  "en": "Do you want to speak in Ndebele or English?"
+ },
+ {
+  "id": "nd0006",
+  "theme": 0,
+  "text": "Uxolo, ufisa ukuba siqhubeke ngeSindebele na?",
+  "en": "Excuse me, do you wish for us to continue in Ndebele?"
+ },
+ {
+  "id": "nd0007",
+  "theme": 0,
+  "text": "Sicela ukwazi ulimi olufuna ukusebenzisa lamuhla.",
+  "en": "Please let us know the language you want to use today."
+ },
+ {
+  "id": "nd0008",
+  "theme": 0,
+  "text": "Ngicela ukubuza ibizo lakho lesibongo sakho mzali.",
+  "en": "Please may I ask your first name and surname, parent."
+ },
+ {
+  "id": "nd0009",
+  "theme": 0,
+  "text": "Ngubani ibizo lakho njalo ubiza ngabani?",
+  "en": "What is your name and what is your surname?"
+ },
+ {
+  "id": "nd0010",
+  "theme": 0,
+  "text": "Sicela usitshele ibizo lakho ukuze sikulobe amabhuku.",
+  "en": "Please tell us your name so that we record your file."
+ },
+ {
+  "id": "nd0011",
+  "theme": 0,
+  "text": "Ucingo lwakho ngilulobe ngabani emaphepheni ethu?",
+  "en": "Under whose name should I record your call in our records?"
+ },
+ {
+  "id": "nd0012",
+  "theme": 0,
+  "text": "Uleminyaka emingaki yokuzalwa njalo mzali?",
+  "en": "How old are you, parent?"
+ },
+ {
+  "id": "nd0013",
+  "theme": 0,
+  "text": "Ungasitshela ukuthi uleminyaka emingaki ngokuhlanganisa?",
+  "en": "Can you tell us how old you are altogether?"
+ },
+ {
+  "id": "nd0014",
+  "theme": 0,
+  "text": "Ibizo ngalithola, kanti uleminyaka emingaki njanje?",
+  "en": "I got the name, now how old are you?"
+ },
+ {
+  "id": "nd0015",
+  "theme": 0,
+  "text": "Umntwana lo okhulumela yena uleminyaka emingaki?",
+  "en": "This child you are speaking for, how old are they?"
+ },
+ {
+  "id": "nd0016",
+  "theme": 0,
+  "text": "Uhlala kuphi, esigabeni siphi kumbe lokitshi liphi?",
+  "en": "Where do you live, in which village or which suburb?"
+ },
+ {
+  "id": "nd0017",
+  "theme": 0,
+  "text": "Sicela ukwazi ilokitshi olihlalayo lapho eBulawayo.",
+  "en": "We request to know the suburb where you reside in Bulawayo."
+ },
+ {
+  "id": "nd0018",
+  "theme": 0,
+  "text": "Uhlala kaNkulumane kumbe kaPumula lapha emadolobheni?",
+  "en": "Do you live in Nkulumane or Pumula here in the city?"
+ },
+ {
+  "id": "nd0019",
+  "theme": 0,
+  "text": "Ngabe uhlala emakhaya eTsholotsho kumbe eKezi?",
+  "en": "Do you happen to live in the rural areas in Tsholotsho or Kezi?"
+ },
+ {
+  "id": "nd0020",
+  "theme": 0,
+  "text": "Sicela incazelo ngekhaya lakho lesigaba ovela kuso.",
+  "en": "Please give us details about your home and the area you come from."
+ },
+ {
+  "id": "nd0021",
+  "theme": 0,
+  "text": "Lihlupho luphi olulani lamuhla emzimbeni wakho?",
+  "en": "What problem do you have in your body today?"
+ },
+ {
+  "id": "nd0022",
+  "theme": 0,
+  "text": "Ulesikhathi eside ungenawo impilakahle enhle na?",
+  "en": "Have you been unwell for a long time?"
+ },
+ {
+  "id": "nd0023",
+  "theme": 0,
+  "text": "Uhlaselwe ngumkhuhlane kumbe ngamakhaza alukhuni njalo?",
+  "en": "Are you affected by a fever or a severe cold as well?"
+ },
+ {
+  "id": "nd0024",
+  "theme": 0,
+  "text": "Sifuna ukukusiza, qaza ukuthi uzwa ubuhlungu ngaphi?",
+  "en": "We want to help you, explain where you feel pain."
+ },
+ {
+  "id": "nd0025",
+  "theme": 0,
+  "text": "Yebo, ibizo lami nginguSipho Ndlovu ovela kaCowdray Park.",
+  "en": "Yes, my name is Sipho Ndlovu coming from Cowdray Park."
+ },
+ {
+  "id": "nd0026",
+  "theme": 0,
+  "text": "Mina ngileminyaka engamatshumi amathathu lalolunye njalo.",
+  "en": "I am thirty-one years old as well."
+ },
+ {
+  "id": "nd0027",
+  "theme": 0,
+  "text": "Ngihlala emakhaya eNkayi kodwa ngizakuba koBulawayo kusasa.",
+  "en": "I live in the rural areas in Nkayi but I will be in Bulawayo tomorrow."
+ },
+ {
+  "id": "nd0028",
+  "theme": 0,
+  "text": "Ngicela ukubhukha isikhathi sokubona udokotela emtholampilo.",
+  "en": "I request to book a time to see the doctor at the clinic."
+ },
+ {
+  "id": "nd0029",
+  "theme": 0,
+  "text": "Lamuhla ngizwa ikhanda litshisa njalo ngilekhwehlela.",
+  "en": "Today I feel my head burning and I also have a cough."
+ },
+ {
+  "id": "nd0030",
+  "theme": 0,
+  "text": "Ngincamela ukukhuluma ulimi lwesiNdebele kuphela mzali.",
+  "en": "I prefer to speak only the Ndebele language, parent."
+ },
+ {
+  "id": "nd0031",
+  "theme": 0,
+  "text": "Kulungile, sesikubhalile emagatsheni ethu wonke lamuhla.",
+  "en": "Alright, we have now registered you in our system today."
+ },
+ {
+  "id": "nd0032",
+  "theme": 0,
+  "text": "Uze emtholampilo ekuseni kakhulu ngeviki elizayo.",
+  "en": "Come to the clinic very early next week."
+ },
+ {
+  "id": "nd0033",
+  "theme": 0,
+  "text": "Ungakhohlwa ukuphatha amaphepha akho aphephileyo mzali.",
+  "en": "Do not forget to bring your proper documents, parent."
+ },
+ {
+  "id": "nd0034",
+  "theme": 0,
+  "text": "Uzawuthola umuthi wakho ezitolo zethu emva kokubona udokotela.",
+  "en": "You will get your medication at our pharmacy after seeing the doctor."
+ },
+ {
+  "id": "nd0035",
+  "theme": 0,
+  "text": "Siyabonga kakhulu ngokutshayela ucingo emtholampilo wethu.",
+  "en": "Thank you very much for calling our clinic."
+ },
+ {
+  "id": "nd0036",
+  "theme": 0,
+  "text": "Sikufisela impilakahle enhle lesibusiso ekhaya lakho.",
+  "en": "We wish you good health and blessings at your home."
+ },
+ {
+  "id": "nd0037",
+  "theme": 0,
+  "text": "Ube lelanga elihle njalo uqaphele emsebenzini wakho.",
+  "en": "Have a good day and take care at your work."
+ },
+ {
+  "id": "nd0038",
+  "theme": 0,
+  "text": "Hamba kuhle, sizabuyela kuwe nxa sesilencazelo zakho.",
+  "en": "Go well, we will get back to you when we have your details."
+ },
+ {
+  "id": "nd0039",
+  "theme": 0,
+  "text": "Salani kuhle, linakekele abantwana bonke ekhaya.",
+  "en": "Remain well, take care of all the children at home."
+ },
+ {
+  "id": "nd0040",
+  "theme": 0,
+  "text": "Siyabonga kakhulu, hlala kuhle ufike emtholampilo kusasa.",
+  "en": "Thank you very much, stay well and arrive at the clinic tomorrow."
+ },
+ {
+  "id": "nd0041",
+  "theme": 1,
+  "text": "Lamuhla ngiphethwe ngumhloko obuhlungu kakhulu lomphezulu otshisa kakhulu.",
+  "en": "Today I have a very painful headache and a high fever."
+ },
+ {
+  "id": "nd0042",
+  "theme": 1,
+  "text": "Umntwana wami ukhala kakhulu njalo umzimba wakhe utshisa okwamamala.",
+  "en": "My child is crying a lot and their body is extremely hot."
+ },
+ {
+  "id": "nd0043",
+  "theme": 1,
+  "text": "Ngitshaywa ngumhloko obuhlungu kusukela izolo ekuseni emtholampilo.",
+  "en": "I have been suffering from a severe headache since yesterday morning."
+ },
+ {
+  "id": "nd0044",
+  "theme": 1,
+  "text": "Umzimba wami wonke uyatshisa njalo ngiyaqhaqhazela ngomqando omkhulu.",
+  "en": "My whole body is burning hot and I am shivering from extreme cold."
+ },
+ {
+  "id": "nd0045",
+  "theme": 1,
+  "text": "Ngilekhwehlela elibuhlungu elingangitshiyiyo okwamaviki amabili manje.",
+  "en": "I have a painful cough that has not left me for two weeks now."
+ },
+ {
+  "id": "nd0046",
+  "theme": 1,
+  "text": "Isifuba sami siyavaliqiseka nxa ngikhohlela kakhulu ebusuku.",
+  "en": "My chest feels tight and congested when I cough a lot at night."
+ },
+ {
+  "id": "nd0047",
+  "theme": 1,
+  "text": "Umntwana ukhwehlela kakhulu uze aphalaze ukudla konke akudlayo.",
+  "en": "The child coughs so severely that he vomits all the food he eats."
+ },
+ {
+  "id": "nd0048",
+  "theme": 1,
+  "text": "Umphimbo wami ubuhlungu kakhulu nxa ngigwinya amathe lamuhla.",
+  "en": "My throat is very painful whenever I swallow saliva today."
+ },
+ {
+  "id": "nd0049",
+  "theme": 1,
+  "text": "Isisu sami siyahambisa njalo ngiyaphalaza kusukela phakathi kobusuku.",
+  "en": "My stomach is running and I am vomiting since midnight."
+ },
+ {
+  "id": "nd0050",
+  "theme": 1,
+  "text": "Umntwana wami uyaqala ukuhambisa isisu lokuphalaza lamuhla ekuseni.",
+  "en": "My child started having diarrhoea and vomiting this morning."
+ },
+ {
+  "id": "nd0051",
+  "theme": 1,
+  "text": "Isisu sami sibuhlungu kakhulu njalo ngizwa ukutshetshela ngaphakathi.",
+  "en": "My stomach is very sore and I feel painful cramps inside."
+ },
+ {
+  "id": "nd0052",
+  "theme": 1,
+  "text": "Ngitshisekelwa ngisesiswini njalo angikwazi ukudla lutho lamuhla.",
+  "en": "I have a burning sensation in my stomach and I cannot eat anything today."
+ },
+ {
+  "id": "nd0053",
+  "theme": 1,
+  "text": "Umhlana wami ubuhlungu kakhulu angikwazi lokusukuma embedeni lami.",
+  "en": "My back hurts so badly I cannot even get up from my bed."
+ },
+ {
+  "id": "nd0054",
+  "theme": 1,
+  "text": "Amalunga ami wonke ayabuhlungu lokuthi ngizwa ngidiniwe sibili.",
+  "en": "All my joints are aching and I feel completely exhausted."
+ },
+ {
+  "id": "nd0055",
+  "theme": 1,
+  "text": "Umlenze wami wesidla uyaqaqamba njalo uvimbile kancane lamuhla.",
+  "en": "My right leg is throbbing with pain and slightly swollen today."
+ },
+ {
+  "id": "nd0056",
+  "theme": 1,
+  "text": "Ngilehlungu elikhulu emahlombe lasebuhleni bomhlana kusukela izolo.",
+  "en": "I have severe pain in my shoulders and lower back since yesterday."
+ },
+ {
+  "id": "nd0057",
+  "theme": 1,
+  "text": "Umzimba wami ulegxabha ebomvu eluma kakhulu kusukela izolo.",
+  "en": "My body has a red rash that is very itchy since yesterday."
+ },
+ {
+  "id": "nd0058",
+  "theme": 1,
+  "text": "Umntwana ulezibanga ezingcinyane ebusweni nasemhlane ezimhlukulayo sibili.",
+  "en": "The child has small spots on the face and back that really bother him."
+ },
+ {
+  "id": "nd0059",
+  "theme": 1,
+  "text": "Isikhumba sami siyayama njalo kulezihlahla ezivelayo ezandleni zami.",
+  "en": "My skin is itching and small bumps are appearing on my hands."
+ },
+ {
+  "id": "nd0060",
+  "theme": 1,
+  "text": "Ngizithwele njalo ngizwa ubuhlungu obukhulu esiswini esingezansi.",
+  "en": "I am pregnant and feeling severe pain in my lower abdomen."
+ },
+ {
+  "id": "nd0061",
+  "theme": 1,
+  "text": "Ngilomntwana esiswini kodwa kulegazana eliphumayo lamuhla ekuseni.",
+  "en": "I am pregnant but there is a little blood coming out this morning."
+ },
+ {
+  "id": "nd0062",
+  "theme": 1,
+  "text": "Ngilezinyanga ezintathu ngizithwele njalo ngiyatshetsha ukusinda kakhulu.",
+  "en": "I am three months pregnant and feeling very heavy and nauseous."
+ },
+ {
+  "id": "nd0063",
+  "theme": 1,
+  "text": "Ngitshotshwa ngisifuba njalo ngiyehluleka ukuphefumula kuhle ngenxa yokuzithwala.",
+  "en": "I have chest tightness and I struggle to breathe well due to pregnancy."
+ },
+ {
+  "id": "nd0064",
+  "theme": 1,
+  "text": "Umntwana wami omncane uyalila ubusuku bonke ngenxa yendlebe emhlungu.",
+  "en": "My young baby cried all night because of a painful ear."
+ },
+ {
+  "id": "nd0065",
+  "theme": 1,
+  "text": "Ulosane lwami kalufuni ukuncinda njalo luyaqhaqhazela kakhulu lamuhla.",
+  "en": "My infant refuses to breastfeed and is shivering heavily today."
+ },
+ {
+  "id": "nd0066",
+  "theme": 1,
+  "text": "Umntwana ulelitshe emqolweni njalo uyahluleka ukumitza ukudla kwakhe.",
+  "en": "The child has a sore throat and is unable to swallow his food."
+ },
+ {
+  "id": "nd0067",
+  "theme": 1,
+  "text": "Umntwanami ulemahlwili esiswini njalo kalakulala kusukela izolo ebusuku.",
+  "en": "My child has sharp abdominal cramps and has not slept since last night."
+ },
+ {
+  "id": "nd0068",
+  "theme": 1,
+  "text": "Ngifuna ukubona udokotela lamuhla ngenxa yoqhuqho olungasambiyo emzimbeni.",
+  "en": "I want to see a doctor today because of persistent chills in my body."
+ },
+ {
+  "id": "nd0069",
+  "theme": 1,
+  "text": "Amehlo ami abomvu njalo ayaluma sibili kusukela kusasa lamuhla.",
+  "en": "My eyes are red and itching very badly since early morning today."
+ },
+ {
+  "id": "nd0070",
+  "theme": 1,
+  "text": "Ngizwa izizumbulu entanyeni njalo kunzima ukuguqula ikhanda lami.",
+  "en": "I feel swollen glands in my neck and turning my head is difficult."
+ },
+ {
+  "id": "nd0071",
+  "theme": 1,
+  "text": "Ngelatshwa amaphilisi izolo kodwa kusebuhlungu kakhulu esiswini sami.",
+  "en": "I was given medication yesterday but my stomach is still very painful."
+ },
+ {
+  "id": "nd0072",
+  "theme": 1,
+  "text": "Ingqondo yami iyazunguzeka njalo ngibona mnyama nxa ngisukuma phezulu.",
+  "en": "I feel lightheaded and my vision goes dark when I stand up."
+ },
+ {
+  "id": "nd0073",
+  "theme": 1,
+  "text": "Ngilobuhlungu obukhulu edolweni lakho lokudla ebebungangivumeli ukuhamba kuhle.",
+  "en": "I have severe pain in my right knee that prevents me from walking properly."
+ },
+ {
+  "id": "nd0074",
+  "theme": 1,
+  "text": "Umntwana ukhula ibande elibuhlungu kakhulu ezinyaweni ngezikhathi zokulala.",
+  "en": "The child gets very painful leg cramps around bedtime."
+ },
+ {
+  "id": "nd0075",
+  "theme": 1,
+  "text": "Inhliziyo yami iyatshaya kakhulu njalo ngizwa ngingela mandla emzimbeni.",
+  "en": "My heart is racing fast and I feel completely weak in my body."
+ },
+ {
+  "id": "nd0076",
+  "theme": 1,
+  "text": "Isandla sami sokunxele sizwa singelalutho njalo siyatshotshozela kakhulu.",
+  "en": "My left hand feels numb and is tingling continuously."
+ },
+ {
+  "id": "nd0077",
+  "theme": 1,
+  "text": "Ngiyaqala ukukhohlela igazi kancane nxa ngivuka ekuseni emnyango.",
+  "en": "I have started coughing up a little blood when I wake up in the morning."
+ },
+ {
+  "id": "nd0078",
+  "theme": 1,
+  "text": "Umntwana uleflemu enengi esifubeni njalo uyahwaza nxa aphefumula khonapho.",
+  "en": "The baby has a lot of chest phlegm and wheezes when breathing."
+ },
+ {
+  "id": "nd0079",
+  "theme": 1,
+  "text": "Kumbe ngile nyongo ngenxa yokuthi ngiyaphalaza uluhlaza njalo ngiyatshetsha.",
+  "en": "Maybe I have a gallbladder issue because I am vomiting green bile and nauseous."
+ },
+ {
+  "id": "nd0080",
+  "theme": 1,
+  "text": "Ngicela usizo lomtholampilo ngoba umntwana womfowethu uyatshisa kakhulu emzimbeni.",
+  "en": "I request help from the clinic because my brother's child has a very high fever."
+ },
+ {
+  "id": "nd0081",
+  "theme": 2,
+  "text": "Isiphi isitho somzimba esithe xaxa ngokuba buhlungu?",
+  "en": "Which part of the body is particularly painful?"
+ },
+ {
+  "id": "nd0082",
+  "theme": 2,
+  "text": "Isilezinsuku ezingaki imfiva le ikuhlupha emzimbeni?",
+  "en": "How many days has this fever been troubling you in your body?"
+ },
+ {
+  "id": "nd0083",
+  "theme": 2,
+  "text": "Ubuhlungu lobu buqale lamuhla kumbe ngesonto eledluleyo?",
+  "en": "Did this pain start today or last week?"
+ },
+ {
+  "id": "nd0084",
+  "theme": 2,
+  "text": "Khona kulegazi eliphumayo nxa ukhwehlela kakhulu?",
+  "en": "Is there blood coming out when you cough heavily?"
+ },
+ {
+  "id": "nd0085",
+  "theme": 2,
+  "text": "Ungangitshela ukuthi amaphilisi la uwathathe nini?",
+  "en": "Can you tell me when you took these pills?"
+ },
+ {
+  "id": "nd0086",
+  "theme": 2,
+  "text": "Kunzima kakhulu ukuphefumula lokuhogela umoya okwamanje na?",
+  "en": "Is it very difficult to breathe and inhale air right now?"
+ },
+ {
+  "id": "nd0087",
+  "theme": 2,
+  "text": "Ubuhlungu buyaqhubeka njalo kumbe buyabuya buyahamba?",
+  "en": "Does the pain continue constantly or does it come and go?"
+ },
+ {
+  "id": "nd0088",
+  "theme": 2,
+  "text": "Kube buhlungu okwangaki ukuhlanza kwakho lamuhla?",
+  "en": "How many times have you vomited today?"
+ },
+ {
+  "id": "nd0089",
+  "theme": 2,
+  "text": "Khona kukhona igazi eliphumayo emlonyeni kumbe emakhaleni?",
+  "en": "Is there blood coming out of your mouth or nose?"
+ },
+ {
+  "id": "nd0090",
+  "theme": 2,
+  "text": "Uphelelwa umoya nxa uhamba kumbe ulele phansi?",
+  "en": "Do you run out of breath when walking or lying down?"
+ },
+ {
+  "id": "nd0091",
+  "theme": 2,
+  "text": "Uke wathatha omunye umuthi ngaphambi kokubiza emtholampilo?",
+  "en": "Did you take any other medicine before calling the clinic?"
+ },
+ {
+  "id": "nd0092",
+  "theme": 2,
+  "text": "Ubuhlungu lobu bulandela esifubeni kusiya emhlane na?",
+  "en": "Does this pain go from your chest to your back?"
+ },
+ {
+  "id": "nd0093",
+  "theme": 2,
+  "text": "Amaphilisi mpi osethathe wona kusukela ekuseni lamuhla?",
+  "en": "Which pills have you taken since this morning?"
+ },
+ {
+  "id": "nd0094",
+  "theme": 2,
+  "text": "Isisu sakho sibuhlungu ngaphi sibili phezulu kumbe phansi?",
+  "en": "Where exactly is your stomach hurting, upper or lower part?"
+ },
+ {
+  "id": "nd0095",
+  "theme": 2,
+  "text": "Ukukhwehlela lokhu kukhona kusukela nini emzimbeni wakho?",
+  "en": "Since when have you had this coughing in your body?"
+ },
+ {
+  "id": "nd0096",
+  "theme": 2,
+  "text": "Khona kukhona igazi endle nxa uya ngaphandle?",
+  "en": "Is there blood in your stool when you go to the bathroom?"
+ },
+ {
+  "id": "nd0097",
+  "theme": 2,
+  "text": "Uqale nini ukuzwa ukuphela amandla emzimbeni njalo?",
+  "en": "When did you start feeling weak in your body as well?"
+ },
+ {
+  "id": "nd0098",
+  "theme": 2,
+  "text": "Kukhona igazi eliphumayo esilondeni leso obulukhuluma ngaso?",
+  "en": "Is there blood coming out of that wound you were talking about?"
+ },
+ {
+  "id": "nd0099",
+  "theme": 2,
+  "text": "Ingabe ikhanda lakho libuhlungu kakhulu kumbe kulula?",
+  "en": "Is your headache very severe or just mild?"
+ },
+ {
+  "id": "nd0100",
+  "theme": 2,
+  "text": "Uke waphuza imithi yesintu kumbe eye-pharmacy lamuhla?",
+  "en": "Have you taken traditional medicines or pharmacy medicine today?"
+ },
+ {
+  "id": "nd0101",
+  "theme": 2,
+  "text": "Lomkhuhlane uqale izolo kumbe kusekuseni kakhulu lamuhla?",
+  "en": "Did this fever start yesterday or early this morning?"
+ },
+ {
+  "id": "nd0102",
+  "theme": 2,
+  "text": "Izinyawo zakho azizimbelanga kumbe ukuvuvuka okuthile njalo?",
+  "en": "Are your feet swollen or showing any other swelling?"
+ },
+ {
+  "id": "nd0103",
+  "theme": 2,
+  "text": "Uyaghefuzela phezulu nxa uqala ukuhamba phandle na?",
+  "en": "Are you panting heavily when you start walking outside?"
+ },
+ {
+  "id": "nd0104",
+  "theme": 2,
+  "text": "Uke watshela omunye udokotela ngobuhlungu lobu obuzwayo?",
+  "en": "Have you told another doctor about this pain you feel?"
+ },
+ {
+  "id": "nd0105",
+  "theme": 2,
+  "text": "Sicela usitshele ukuthi ubuhlungu buhlezi kusiphi isigaba?",
+  "en": "Please tell us what level the pain is at?"
+ },
+ {
+  "id": "nd0106",
+  "theme": 2,
+  "text": "Khona kukhona ukubila mhlophe kumbe ukugxisha esilondeni?",
+  "en": "Is there pus or discharge in the wound?"
+ },
+ {
+  "id": "nd0107",
+  "theme": 2,
+  "text": "Uphazamiseka ukuphefumula nxa ukhuluma nathi ecingweni?",
+  "en": "Is your breathing disturbed while talking to us on the phone?"
+ },
+ {
+  "id": "nd0108",
+  "theme": 2,
+  "text": "Ngabe umuthi lo owuphuzileyo ukusizile nxa uwuthatha?",
+  "en": "Did this medicine you drank help you when you took it?"
+ },
+ {
+  "id": "nd0109",
+  "theme": 2,
+  "text": "Izinhlungu lezi zibukhali kakhulu ukuthi ungeke waphumula?",
+  "en": "Are these pains so sharp that you cannot rest?"
+ },
+ {
+  "id": "nd0110",
+  "theme": 2,
+  "text": "Ukugula lokhu kukuqale ngemva kokudla ukudla okuthile?",
+  "en": "Did this sickness start after eating certain food?"
+ },
+ {
+  "id": "nd0111",
+  "theme": 2,
+  "text": "Imisipha yakho iyabuhlungu njalo kumbe kwenzakalani emzimbeni?",
+  "en": "Are your muscles painful as well or what is happening in your body?"
+ },
+ {
+  "id": "nd0112",
+  "theme": 2,
+  "text": "Uke wagula ngendlela efana lale ngaphambili na?",
+  "en": "Have you ever been sick in a way like this before?"
+ },
+ {
+  "id": "nd0113",
+  "theme": 2,
+  "text": "Kunamandla angani ubuhlungu lobu obuzwayo phezulu na?",
+  "en": "How strong is this pain you are feeling?"
+ },
+ {
+  "id": "nd0114",
+  "theme": 2,
+  "text": "Uphuthelwa ngumoya nxa ukhwehlela kumbe uyathimula njalo?",
+  "en": "Do you get short of breath when coughing or sneezing?"
+ },
+ {
+  "id": "nd0115",
+  "theme": 2,
+  "text": "Usuthathe amaphilisi amangaki omkhuhlane kusukela izolo?",
+  "en": "How many fever pills have you taken since yesterday?"
+ },
+ {
+  "id": "nd0116",
+  "theme": 2,
+  "text": "Khona kukhona ezinye izitho zendlu ezihlutshwa ngumkhuhlane?",
+  "en": "Are there other family members affected by the fever?"
+ },
+ {
+  "id": "nd0117",
+  "theme": 2,
+  "text": "Uyazizwa usitshisa umzimba kumbe uqhaqhazela ngomqando?",
+  "en": "Do you feel hot in the body or shivering with cold?"
+ },
+ {
+  "id": "nd0118",
+  "theme": 2,
+  "text": "Lobutshintsho emzimbeni bulamandla angani okwamanje kuwe?",
+  "en": "How strong are these body changes for you right now?"
+ },
+ {
+  "id": "nd0119",
+  "theme": 2,
+  "text": "Khona kulegazi elibonakalayo kumchitheko wakho lamuhla na?",
+  "en": "Is there visible blood in your discharge today?"
+ },
+ {
+  "id": "nd0120",
+  "theme": 2,
+  "text": "Ngabe uhlutshwa ngobuhlungu obudlula kakhulu endaweni ethile?",
+  "en": "Are you troubled by pain that is very severe in a specific area?"
+ },
+ {
+  "id": "nd0121",
+  "theme": 3,
+  "text": "Natha amanzi amanengi kakhulu nsuku zonke ukuze ungaswelakali emzimbeni.",
+  "en": "Drink plenty of water every day so you do not get dehydrated."
+ },
+ {
+  "id": "nd0122",
+  "theme": 3,
+  "text": "Phumula kakhulu emsebenzini lamuhla ukuze umzimba uthole amandla.",
+  "en": "Rest a lot from work today so your body regains strength."
+ },
+ {
+  "id": "nd0123",
+  "theme": 3,
+  "text": "Thatha amaphilisi la kabili ngelanga ngemva kokudla ukudla kwakho.",
+  "en": "Take these pills twice a day after eating your food."
+ },
+ {
+  "id": "nd0124",
+  "theme": 3,
+  "text": "Woza emtholampilo masinyane ukuze udokotela akuhlole kuhle.",
+  "en": "Come to the clinic quickly so the doctor can examine you properly."
+ },
+ {
+  "id": "nd0125",
+  "theme": 3,
+  "text": "Hamba esibhedlela samanje nxa uzwa ubuhlungu obukhulu esifubeni.",
+  "en": "Go to the hospital right now if you feel severe chest pain."
+ },
+ {
+  "id": "nd0126",
+  "theme": 3,
+  "text": "Fonela i-ambhulansi masinyane nxa uqala ukuhluleka ukuphefumula.",
+  "en": "Call an ambulance immediately if you start having trouble breathing."
+ },
+ {
+  "id": "nd0127",
+  "theme": 3,
+  "text": "Nxa umzimba utshisa kakhulu, sula ngendwangu lemanzi abandayo.",
+  "en": "If your body is very hot, wipe with a cool wet cloth."
+ },
+ {
+  "id": "nd0128",
+  "theme": 3,
+  "text": "Unganakani kakhulu, phumula endlini njalo unganathi utshwala samanje.",
+  "en": "Don't worry too much, rest indoors and don't drink alcohol right now."
+ },
+ {
+  "id": "nd0129",
+  "theme": 3,
+  "text": "Natha umuthi wakho wemkhuhlane phakathi kwamahora layitshumi lamabili.",
+  "en": "Take your fever medicine every twelve hours."
+ },
+ {
+  "id": "nd0130",
+  "theme": 3,
+  "text": "Kumele udle ukudla okulula ngaphambi kokumiza amaphilisi la.",
+  "en": "You must eat light food before swallowing these pills."
+ },
+ {
+  "id": "nd0131",
+  "theme": 3,
+  "text": "Nxa ungezwa ngcono ngemva kwezinsuku ezimbili, buyela emtholampilo.",
+  "en": "If you don't feel better after two days, return to the clinic."
+ },
+ {
+  "id": "nd0132",
+  "theme": 3,
+  "text": "Siza uhlale phansi uphumule nxa uzwa ungezwa kuhle ekhanda.",
+  "en": "Please sit down and rest if you feel dizzy in the head."
+ },
+ {
+  "id": "nd0133",
+  "theme": 3,
+  "text": "Yana esibhedlela masinyane nxa umntwana ehlula ukunatha uchago.",
+  "en": "Go to the hospital immediately if the baby refuses to drink milk."
+ },
+ {
+  "id": "nd0134",
+  "theme": 3,
+  "text": "Fonela abezembuyiselo kumbe i-ambhulansi nxa udinga usizo olukhulu.",
+  "en": "Call emergency services or an ambulance if you need urgent help."
+ },
+ {
+  "id": "nd0135",
+  "theme": 3,
+  "text": "Ungakhohlwa ukunatha amaphilisi akho njengokusho kadokotela lamuhla.",
+  "en": "Don't forget to take your pills today as instructed by the doctor."
+ },
+ {
+  "id": "nd0136",
+  "theme": 3,
+  "text": "Qaqolosa indwangu evaleke emqala ukuze uthole umoya oweneleyo.",
+  "en": "Loosen tight clothing around the neck to get enough air."
+ },
+ {
+  "id": "nd0137",
+  "theme": 3,
+  "text": "Hamba uyadinga udokotela emtholampilo nxa uqala ukuhlanta kakhulu.",
+  "en": "Go and see a doctor at the clinic if you start vomiting a lot."
+ },
+ {
+  "id": "nd0138",
+  "theme": 3,
+  "text": "Hlala phansi ungenzi umsebenzi olukhuni lamuhla ukuze welapheke.",
+  "en": "Sit down and do no hard work today so that you heal."
+ },
+ {
+  "id": "nd0139",
+  "theme": 3,
+  "text": "Thatha imithi yakho yonke njengoba uchazeliwe ngumhlengikazi emtholampilo.",
+  "en": "Take all your medication as explained by the nurse at the clinic."
+ },
+ {
+  "id": "nd0140",
+  "theme": 3,
+  "text": "Nxa umkhuhlane ungapheli masinyane, shayela ucingo kulomtholampilo njalo.",
+  "en": "If the fever doesn't go away quickly, call this clinic again."
+ },
+ {
+  "id": "nd0141",
+  "theme": 3,
+  "text": "Geza izandla zakho ngensipho lamanzi ngaphambi kokudla amaphilisi.",
+  "en": "Wash your hands with soap and water before taking pills."
+ },
+ {
+  "id": "nd0142",
+  "theme": 3,
+  "text": "Ungahambi ukutshiswa lilanga nxa ungezwa kuhle emzimbeni lamuhla.",
+  "en": "Don't walk in the hot sun if you feel unwell today."
+ },
+ {
+  "id": "nd0143",
+  "theme": 3,
+  "text": "Woza emtholampilo kusasa ekuseni kakhulu ukuze unikezwe umuthi.",
+  "en": "Come to the clinic early tomorrow morning to be given medicine."
+ },
+ {
+  "id": "nd0144",
+  "theme": 3,
+  "text": "Yana esibhedlela seMpilo kumbe seUnited Bulawayo Hospitals samanje.",
+  "en": "Go to Mpilo Hospital or United Bulawayo Hospitals right now."
+ },
+ {
+  "id": "nd0145",
+  "theme": 3,
+  "text": "Fonela i-ambhulansi nxa ubona igazi elinengi liziphuphuma samanje.",
+  "en": "Call an ambulance if you see heavy bleeding right now."
+ },
+ {
+  "id": "nd0146",
+  "theme": 3,
+  "text": "Phumula embhedeni uze uzwe ukuthi amandla akho abuyile.",
+  "en": "Rest in bed until you feel that your strength has returned."
+ },
+ {
+  "id": "nd0147",
+  "theme": 3,
+  "text": "Natha itiye elitshisayo lewosho nxa uqhuqha ngomqando ekuseni.",
+  "en": "Drink hot tea with lemon if you are shivering from cold in the morning."
+ },
+ {
+  "id": "nd0148",
+  "theme": 3,
+  "text": "Siza ungamizi amaphilisi la nxa ulelanga elingenalutho esiswini.",
+  "en": "Please don't swallow these pills on an empty stomach."
+ },
+ {
+  "id": "nd0149",
+  "theme": 3,
+  "text": "Ungazihluphi ngokusebenza, hlala phansi ucele usizo lomndeni.",
+  "en": "Don't bother working, sit down and ask for help from family."
+ },
+ {
+  "id": "nd0150",
+  "theme": 3,
+  "text": "Hlola ukutshisa komzimba wakho ngemva kwamahora amane njalo njalo.",
+  "en": "Check your body temperature every four hours continuously."
+ },
+ {
+  "id": "nd0151",
+  "theme": 3,
+  "text": "Kumele uzoza emtholampilo nxa ubuhlungu buqhubeka kakhulu.",
+  "en": "You must come to the clinic if the pain continues severely."
+ },
+ {
+  "id": "nd0152",
+  "theme": 3,
+  "text": "Thatha iphilisi linye ekuseni elinye njalo kusihlwa ngemva kokudla.",
+  "en": "Take one pill in the morning and another in the evening after eating."
+ },
+ {
+  "id": "nd0153",
+  "theme": 3,
+  "text": "Nxa ubona ukuthi ingane iyaxukuxa, iyise esibhedlela masinyane.",
+  "en": "If you notice the child having convulsions, take them to the hospital immediately."
+ },
+ {
+  "id": "nd0154",
+  "theme": 3,
+  "text": "Shayela i-ambhulansi nxa ugogo ehluleka ukuvuka kumbe ukukhuluma.",
+  "en": "Call an ambulance if grandmother is unable to wake up or speak."
+ },
+ {
+  "id": "nd0155",
+  "theme": 3,
+  "text": "Hlala endaweni ethuleyo njalo epholileyo ukuze ikhanda lidlule.",
+  "en": "Stay in a quiet and cool place so the headache passes."
+ },
+ {
+  "id": "nd0156",
+  "theme": 3,
+  "text": "Siza udle izithelo lemifino uzwe amandla athakazelelayo emzimbeni.",
+  "en": "Please eat fruits and vegetables to gain healthy strength in the body."
+ },
+ {
+  "id": "nd0157",
+  "theme": 3,
+  "text": "Woza emtholampilo uzothatha umuthi wakho omutsha owoleyo.",
+  "en": "Come to the clinic to collect your new refill medication."
+ },
+ {
+  "id": "nd0158",
+  "theme": 3,
+  "text": "Hamba masinyane esibhedlela nxa ulephuphu elibuhlungu esifubeni sakho.",
+  "en": "Go immediately to the hospital if you have a sharp pain in your chest."
+ },
+ {
+  "id": "nd0159",
+  "theme": 3,
+  "text": "Natha amanzi acidwe ngomhluzi nxa usiswa sisisu njalo uzwa unwabu.",
+  "en": "Drink rehydration fluids if you have diarrhea and feel weak."
+ },
+ {
+  "id": "nd0160",
+  "theme": 3,
+  "text": "Siyakucela ukuba uze emtholampilo nxa unqonqosa imilenze yakho.",
+  "en": "We request that you come to the clinic if your legs swell up."
+ },
+ {
+  "id": "nd0161",
+  "theme": 4,
+  "text": "Salibonani, wamkelekile emtholampilo wethu lamuhla.",
+  "en": "Hello, welcome to our clinic today."
+ },
+ {
+  "id": "nd0162",
+  "theme": 4,
+  "text": "Ngifuna ukutshintsha usuku lokubona udokotela uQhubani.",
+  "en": "I want to change the date to see doctor Qhubani."
+ },
+ {
+  "id": "nd0163",
+  "theme": 4,
+  "text": "Uzafika ngoLwesine ngehora lesiphiwo ekuseni.",
+  "en": "You will arrive on Thursday at eight o'clock in the morning."
+ },
+ {
+  "id": "nd0164",
+  "theme": 4,
+  "text": "Ngicela ukubhukha i-appointment ngoMvulo ozayo.",
+  "en": "Please, I would like to book an appointment next Monday."
+ },
+ {
+  "id": "nd0165",
+  "theme": 4,
+  "text": "Ngingathatha amaphilisi amabili ngemva kokudla ntambama na?",
+  "en": "Can I take two pills after eating in the afternoon?"
+ },
+ {
+  "id": "nd0166",
+  "theme": 4,
+  "text": "Umntwana uleminyaka emithathu lokuhlola kuka dokotela.",
+  "en": "The child is three years old for the doctor's checkup."
+ },
+ {
+  "id": "nd0167",
+  "theme": 4,
+  "text": "Inombolo yami yocingo ithi ziro fitshi mbili ne.",
+  "en": "My phone number is zero seven two four."
+ },
+ {
+  "id": "nd0168",
+  "theme": 4,
+  "text": "Udokotela unikeze izihlahla ezimbili kumbe ezithathu zokunatha.",
+  "en": "The doctor gave two or three liquid medicines to drink."
+ },
+ {
+  "id": "nd0169",
+  "theme": 4,
+  "text": "Ufuna ukuza ngoLwesibili kumbe ngoLwesithathu emtholampilo?",
+  "en": "Do you want to come on Tuesday or Wednesday to the clinic?"
+ },
+ {
+  "id": "nd0170",
+  "theme": 4,
+  "text": "Ngicela ukususa usuku lwami ngoba ngiyagula lamuhla.",
+  "en": "Please cancel my date because I am sick today."
+ },
+ {
+  "id": "nd0171",
+  "theme": 4,
+  "text": "Ugogo uleminyaka engamatshumi ayisitshiyagalombili lanhlanu.",
+  "en": "Grandmother is eighty-five years old."
+ },
+ {
+  "id": "nd0172",
+  "theme": 4,
+  "text": "Nathisa umntwana amathonsi amathathu emithi elangeni linye.",
+  "en": "Give the child three drops of medicine in one day."
+ },
+ {
+  "id": "nd0173",
+  "theme": 4,
+  "text": "Uhlelo lwakho luqala ngehora lesitshiyagalolunye ekuseni.",
+  "en": "Your schedule starts at nine o'clock in the morning."
+ },
+ {
+  "id": "nd0174",
+  "theme": 4,
+  "text": "U-Gugu uleminyaka engamatshumi amabili lanhlanu lamuhla.",
+  "en": "Gugu is twenty-five years old today."
+ },
+ {
+  "id": "nd0175",
+  "theme": 4,
+  "text": "Bhala inombolo yami ethi ziro fitshi mbili hlanu.",
+  "en": "Write down my number which is zero seven two five."
+ },
+ {
+  "id": "nd0176",
+  "theme": 4,
+  "text": "Sesikubhalisile usuku lwakho ngoLwesihlanu emahorenini amathathu.",
+  "en": "We have registered your date for Friday at three o'clock."
+ },
+ {
+  "id": "nd0177",
+  "theme": 4,
+  "text": "Uzanatha umuthi leli kabili ngelanga njalo emini.",
+  "en": "You will take this medicine twice a day and at noon."
+ },
+ {
+  "id": "nd0178",
+  "theme": 4,
+  "text": "Siphinde sikhulume ngoMvulo ekuseni nxa ufuna ukuza.",
+  "en": "Let us speak again on Monday morning if you want to come."
+ },
+ {
+  "id": "nd0179",
+  "theme": 4,
+  "text": "Ingabe ungadla amaphilisi amane ngehora lesithupha?",
+  "en": "Can you take four pills at six o'clock?"
+ },
+ {
+  "id": "nd0180",
+  "theme": 4,
+  "text": "Usuku lwami ngoLwesithathu luhlelwe kahle emtholampilo.",
+  "en": "My date on Wednesday is arranged well at the clinic."
+ },
+ {
+  "id": "nd0181",
+  "theme": 4,
+  "text": "Ngifuna ukuhlolwa ngomhlaka amatshemi amabili kuMphala.",
+  "en": "I want to be examined on the second of October."
+ },
+ {
+  "id": "nd0182",
+  "theme": 4,
+  "text": "Ngena emtholampilo ngoLwesine emahorenini amabili ntambama.",
+  "en": "Enter the clinic on Thursday at two o'clock in the afternoon."
+ },
+ {
+  "id": "nd0183",
+  "theme": 4,
+  "text": "Unganathi amaphilisi adlula amathathu ngelanga linye.",
+  "en": "Do not take more than three pills in one day."
+ },
+ {
+  "id": "nd0184",
+  "theme": 4,
+  "text": "Ngilokhu ngilindele udokotela emahorenini amabili emtholampilo.",
+  "en": "I am still waiting for the doctor for two hours at the clinic."
+ },
+ {
+  "id": "nd0185",
+  "theme": 4,
+  "text": "Usuku lwakho loluhlolo luqonde ngoMgqibelo ekuseni.",
+  "en": "Your checkup date is set for Saturday morning."
+ },
+ {
+  "id": "nd0186",
+  "theme": 4,
+  "text": "Ngicela ukutshintsha i-appointment yami njalo ngibhukhe usuku olutsha.",
+  "en": "Please I want to change my appointment and book a new date."
+ },
+ {
+  "id": "nd0187",
+  "theme": 4,
+  "text": "Ngiqede ukunatha amaphilisi ahlanu adluleyo izolo.",
+  "en": "I finished taking the five remaining pills yesterday."
+ },
+ {
+  "id": "nd0188",
+  "theme": 4,
+  "text": "Ngingabuya emtholampilo ngoSonto ngehora lesine na?",
+  "en": "Can I come back to the clinic on Sunday at four o'clock?"
+ },
+ {
+  "id": "nd0189",
+  "theme": 4,
+  "text": "Ucingo lwakhe lulombolo ezithi ziro fitshi mbili thathu.",
+  "en": "His phone has numbers zero seven two three."
+ },
+ {
+  "id": "nd0190",
+  "theme": 4,
+  "text": "Ubaba uleminyaka engamatshumi ayisikhombisa lanhlanu.",
+  "en": "Father is seventy-five years old."
+ },
+ {
+  "id": "nd0191",
+  "theme": 4,
+  "text": "Ngenzani nxa ngikhohlwe ukunatha imithi ngoLwesibili?",
+  "en": "What do I do if I forget to take medication on Tuesday?"
+ },
+ {
+  "id": "nd0192",
+  "theme": 4,
+  "text": "Udle amaphilisi amabili ekuseni langemva kokudla ntambama.",
+  "en": "Take two pills in the morning and after eating in the afternoon."
+ },
+ {
+  "id": "nd0193",
+  "theme": 4,
+  "text": "Sibize ecingweni lwesibili nxa udinga usuku olutsha.",
+  "en": "Call us on the second phone if you need a new date."
+ },
+ {
+  "id": "nd0194",
+  "theme": 4,
+  "text": "Amaphilisi amane anikwe umntwana oneminyaka emihlanu.",
+  "en": "Four pills were given to a child who is five years old."
+ },
+ {
+  "id": "nd0195",
+  "theme": 4,
+  "text": "Usuku olulandelayo ngoLwesihlanu ngehora lesithupha.",
+  "en": "The next date is Friday at six o'clock."
+ },
+ {
+  "id": "nd0196",
+  "theme": 4,
+  "text": "Ikhehla lileminyaka engamatshumi ayisikhombisa lamabili.",
+  "en": "The old man is seventy-two years old."
+ },
+ {
+  "id": "nd0197",
+  "theme": 4,
+  "text": "Udokotela uzafika emtholampilo ngehora lesitshiyagalolunye.",
+  "en": "The doctor will arrive at the clinic at nine o'clock."
+ },
+ {
+  "id": "nd0198",
+  "theme": 4,
+  "text": "Uyacela ukubhukha usuku ngoMvulo kumbe ngoLwesine?",
+  "en": "Are you asking to book a date on Monday or Thursday?"
+ },
+ {
+  "id": "nd0199",
+  "theme": 4,
+  "text": "Fona kunombolo ethi ziro fitshi mbili hlanu ziro.",
+  "en": "Call the number zero seven two five zero."
+ },
+ {
+  "id": "nd0200",
+  "theme": 4,
+  "text": "Thatha amaphilisi amabili ngoLwesithathu njalo lamuhla ntambama.",
+  "en": "Take two pills on Wednesday and also today in the afternoon."
+ },
+ {
+  "id": "nd0201",
+  "theme": 5,
+  "text": "Siyakwamukela emtholampilo, ungacela nini usizo lamuhla?",
+  "en": "Welcome to the clinic, when can you ask for help today?"
+ },
+ {
+  "id": "nd0202",
+  "theme": 5,
+  "text": "Ngicela ukubhukha indawo yokubona udokotela ngeviki elizayo.",
+  "en": "I would like to book a slot to see the doctor next week."
+ },
+ {
+  "id": "nd0203",
+  "theme": 5,
+  "text": "Uxolo, ngicela uchaze kabanzi ngenkinga yezempilakahle yakho.",
+  "en": "Excuse me, please explain further about your health problem."
+ },
+ {
+  "id": "nd0204",
+  "theme": 5,
+  "text": "Inhloko yami ibuhlungu kakhulu njalo ngiyahlonza nxa ngisukuma.",
+  "en": "My head hurts a lot and I feel dizzy when I stand up."
+ },
+ {
+  "id": "nd0205",
+  "theme": 5,
+  "text": "Ukleliswe kuyo imizuzu yokugcina kumbe ufuna ukuqala ekuseni?",
+  "en": "Are you listed for the final session or do you want to start in the morning?"
+ },
+ {
+  "id": "nd0206",
+  "theme": 5,
+  "text": "Ngingathanda ukuza ekuseni njalo ngilecece eliqatha endlebeni.",
+  "en": "I would like to come in the morning as I have a sharp pain in my ear."
+ },
+ {
+  "id": "nd0207",
+  "theme": 5,
+  "text": "Qaphela ukuthi uze labomazisi bakho lapha emtholampilo kusasa.",
+  "en": "Make sure to bring your identity documents here to the clinic tomorrow."
+ },
+ {
+  "id": "nd0208",
+  "theme": 5,
+  "text": "Uxolo, ngingaqala ukubhalisa lapha emtholampilo ngaphandle kwekhadi na?",
+  "en": "Pardon me, can I start registering here at the clinic without a card?"
+ },
+ {
+  "id": "nd0209",
+  "theme": 5,
+  "text": "Yebo, kodwa gqoka isigqoko sakho sobuso uze uzocacisa amagama.",
+  "en": "Yes, but wear your face mask until you come to clarify your names."
+ },
+ {
+  "id": "nd0210",
+  "theme": 5,
+  "text": "Iqolo lami liyahlaba kabi nxa ngigxuma kumbe ngihamba.",
+  "en": "My lower back stabs terribly when I jump or walk."
+ },
+ {
+  "id": "nd0211",
+  "theme": 5,
+  "text": "Sihlele ingxoxo ladokotela lamuhla ebusuku kumbe kusasa ekuseni?",
+  "en": "Should we schedule a consultation with the doctor tonight or tomorrow morning?"
+ },
+ {
+  "id": "nd0212",
+  "theme": 5,
+  "text": "Ngiyacela ukudlula emtholampilo ngesikhathi sango-10 ekuseni kusasa.",
+  "en": "I kindly ask to pass by the clinic at 10 AM tomorrow."
+ },
+ {
+  "id": "nd0213",
+  "theme": 5,
+  "text": "Bhala phansi inamba lenqolobane yokulinda eyaqokiweyo lapha.",
+  "en": "Write down the number of the designated waiting booth here."
+ },
+ {
+  "id": "nd0214",
+  "theme": 5,
+  "text": "Uyacela ukungichazela njalo ngezindleko zobuhlanganiso bokuhlola igazi?",
+  "en": "Could you please also explain to me the costs of blood testing consultation?"
+ },
+ {
+  "id": "nd0215",
+  "theme": 5,
+  "text": "Ungakhathazeki, ingxenye enengi yembhadalo idlulisele kukhadi yomshwalense.",
+  "en": "Don't worry, a large part of the payment is transferred to the insurance card."
+ },
+ {
+  "id": "nd0216",
+  "theme": 5,
+  "text": "Ngincamela ukuxoxisana ladokotela omkhulu ngezinso zami ezibuhlungu.",
+  "en": "I prefer to speak with the senior doctor about my painful kidneys."
+ },
+ {
+  "id": "nd0217",
+  "theme": 5,
+  "text": "Udokotela uzagxila kakhulu ekuhloleni amaciya lamacici endlebeni yakho.",
+  "en": "The doctor will focus heavily on examining the spots and piercings in your ear."
+ },
+ {
+  "id": "nd0218",
+  "theme": 5,
+  "text": "Ngiqalise ukuhlanza izolo ebusuku njalo amadolo ami ayathothonga.",
+  "en": "I started vomiting last night and my knees are throbbing."
+ },
+ {
+  "id": "nd0219",
+  "theme": 5,
+  "text": "Gcwalisa imizuzu emihlanu nxa sisaqola amaphepha akho omtholampilo.",
+  "en": "Wait five minutes while we gather your clinic documents."
+ },
+ {
+  "id": "nd0220",
+  "theme": 5,
+  "text": "Ingxangxasi yokukhohlela iyagcwele esifubeni sami kusukela izolo.",
+  "en": "Cough mucus is build up full in my chest since yesterday."
+ },
+ {
+  "id": "nd0221",
+  "theme": 5,
+  "text": "Ungacela ucingo lwakho ukuthi lunganqamuki nxa sikudlulisela kumhlengikazi.",
+  "en": "Please ensure your phone doesn't disconnect while we transfer you to the nurse."
+ },
+ {
+  "id": "nd0222",
+  "theme": 5,
+  "text": "Linjani, ngicela ukubuza ngeziqu zamaphilisi emkhuhlane emahala.",
+  "en": "How are you, I'd like to ask about the quantities of free fever pills."
+ },
+ {
+  "id": "nd0223",
+  "theme": 5,
+  "text": "Amaflemu aseqalile ukuxokozela esifubeni samaphaphu akhe kumbe qha?",
+  "en": "Has phlegm started rattling in his lungs or not?"
+ },
+ {
+  "id": "nd0224",
+  "theme": 5,
+  "text": "Qha, umntwana uyaqhuqha kakhulu njalo uyahlahlamba nxa elele.",
+  "en": "No, the child is shivering heavily and groaning when asleep."
+ },
+ {
+  "id": "nd0225",
+  "theme": 5,
+  "text": "Qaphela ukunika umntwana ingxenye encane yamaphilisi amabili qha.",
+  "en": "Be careful to give the child a small portion of two pills only."
+ },
+ {
+  "id": "nd0226",
+  "theme": 5,
+  "text": "Ngiyaxolisa kakhulu, ngingadla amaphilisi lokhu ngaphambi kwesisu esigcweleyo?",
+  "en": "I apologize, can I take these pills before having a full stomach?"
+ },
+ {
+  "id": "nd0227",
+  "theme": 5,
+  "text": "Yidla kuqala ukudla okuthambileyo njalo unganwi inkezo ezigcweleyo.",
+  "en": "Eat soft food first and do not drink full cups."
+ },
+ {
+  "id": "nd0228",
+  "theme": 5,
+  "text": "Ingqondo yami iyazula njalo ngileqolo elihlaba njengomkhonto.",
+  "en": "My mind is spinning and my lower back stabs like a spear."
+ },
+ {
+  "id": "nd0229",
+  "theme": 5,
+  "text": "Gxila eselulekweni sikadokotela, uze emtholampilo masinyane lamuhla.",
+  "en": "Focus on the doctor's advice, come to the clinic immediately today."
+ },
+ {
+  "id": "nd0230",
+  "theme": 5,
+  "text": "Ingxoxo yethu iyacacisa kakhulu, ngiyabonga kakhulu mhlengikazi.",
+  "en": "Our conversation clarifies a lot, thank you very much nurse."
+ },
+ {
+  "id": "nd0231",
+  "theme": 5,
+  "text": "Ngena emzini womtholampilo uqonde ekamelo elibhalwe ukuthi xola.",
+  "en": "Enter the clinic building and head straight to the room marked rest/calm."
+ },
+ {
+  "id": "nd0232",
+  "theme": 5,
+  "text": "Ngingaqala nini ukuhlanza izilonda ezisemilenzeni yami ngamanzi?",
+  "en": "When can I start washing the wounds on my legs with water?"
+ },
+ {
+  "id": "nd0233",
+  "theme": 5,
+  "text": "Umcacisi wethu uzakutshela nxa sokumele ugqoke amabhandetshi amatsha.",
+  "en": "Our advisor will tell you when you ought to put on fresh bandages."
+ },
+ {
+  "id": "nd0234",
+  "theme": 5,
+  "text": "Nxaniwe kakhulu njalo amadolo ami ayagxuma lapho ngihamba.",
+  "en": "I am very thirsty and my knees buckle when I walk."
+ },
+ {
+  "id": "nd0235",
+  "theme": 5,
+  "text": "Sizamcela udokotela ukuba axolise inhliziyo yakho ngezihlahla lezi.",
+  "en": "We will ask the doctor to soothe your heart with these remedies."
+ },
+ {
+  "id": "nd0236",
+  "theme": 5,
+  "text": "Inqola yomtholampilo ingabuya nini lapha ekhaya eLuveve?",
+  "en": "When can the clinic vehicle come here to the home in Luveve?"
+ },
+ {
+  "id": "nd0237",
+  "theme": 5,
+  "text": "Inqola isiqalile indlela, yahlala phansi uqaphele ucingo lwakho.",
+  "en": "The vehicle has started the journey, sit down and watch your phone."
+ },
+ {
+  "id": "nd0238",
+  "theme": 5,
+  "text": "Ngesikhatshana esincane lesi, ngizagqoka izambatho ezimnandi ukuze ngingaqhuqhi.",
+  "en": "In this short while, I will wear comfortable clothes so I don't shiver."
+ },
+ {
+  "id": "nd0239",
+  "theme": 5,
+  "text": "Uxolo ngokulinda, sekuxoxiswene labodokotela abancane ngomkhuhlane wakho.",
+  "en": "Sorry for waiting, consultations have been made with junior doctors about your fever."
+ },
+ {
+  "id": "nd0240",
+  "theme": 5,
+  "text": "Siyabonga njalo, siqonde emtholampilo omkhulu ngaphandle kokulinda.",
+  "en": "Thank you again, we are heading straight to the main clinic without waiting."
+ }
+]

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voice recording: Shona and Ndebele</title>
+<style>
+  :root { --bg:#0f1513; --card:#18211e; --fg:#eef3f0; --muted:#9db0a7; --accent:#38bd8c; --warn:#f0b35a; --bad:#ef6a6a; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.5 system-ui, "Segoe UI", sans-serif; background:var(--bg); color:var(--fg); }
+  main { max-width:640px; margin:0 auto; padding:20px 16px 48px; }
+  h1 { font-size:1.4rem; margin:0 0 4px; }
+  p { margin:8px 0; color:var(--muted); }
+  .card { background:var(--card); border-radius:16px; padding:16px; margin:16px 0; }
+  label { display:block; margin:12px 0 4px; font-weight:600; }
+  input, select, textarea { width:100%; max-width:100%; padding:10px 12px; border-radius:10px; border:1px solid #2c3a35; background:#0f1513; color:var(--fg); font:inherit; }
+  textarea { min-height:96px; font-size:1.25rem; line-height:1.4; resize:vertical; }
+  .row { display:flex; gap:10px; flex-wrap:wrap; }
+  .row > * { flex:1 1 140px; min-width:0; }
+  button { min-height:48px; padding:10px 16px; border-radius:12px; border:0; font:600 1rem system-ui, sans-serif; cursor:pointer; background:#26342f; color:var(--fg); }
+  button.primary { background:var(--accent); color:#06110d; }
+  button.rec { background:var(--bad); color:#fff; }
+  button:disabled { opacity:.45; cursor:not-allowed; }
+  .check { display:flex; gap:10px; align-items:flex-start; font-weight:400; color:var(--fg); }
+  .check input { width:auto; margin-top:4px; }
+  .muted { color:var(--muted); font-size:.92rem; }
+  .en { color:var(--muted); margin-top:6px; }
+  .bar { height:8px; background:#26342f; border-radius:99px; overflow:hidden; margin:8px 0; }
+  .bar > div { height:100%; background:var(--accent); width:0; transition:width .2s; }
+  .status { min-height:1.5em; margin-top:8px; }
+  .status.bad { color:var(--bad); } .status.ok { color:var(--accent); } .status.warn { color:var(--warn); }
+  audio { width:100%; margin-top:10px; }
+  .hidden { display:none; }
+  .level { height:10px; background:#26342f; border-radius:99px; overflow:hidden; margin-top:10px; }
+  .level > div { height:100%; width:0; background:var(--warn); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Help an AI speak Shona and Ndebele properly</h1>
+  <p>Read short clinic sentences aloud in your natural accent. Each one takes about 5 seconds. You can stop any time; everything you keep is saved.</p>
+
+  <section id="setup" class="card">
+    <label for="name">Your name</label>
+    <input id="name" autocomplete="name" maxlength="80">
+    <div class="row">
+      <div>
+        <label for="lang">Language</label>
+        <select id="lang"><option value="shona">ChiShona</option><option value="ndebele">isiNdebele</option></select>
+      </div>
+      <div>
+        <label for="region">Where you grew up</label>
+        <input id="region" placeholder="e.g. Harare, Bulawayo, Gwanda" maxlength="60">
+      </div>
+    </div>
+    <div class="row">
+      <div>
+        <label for="gender">Voice (optional)</label>
+        <select id="gender"><option value="">Prefer not to say</option><option>Female</option><option>Male</option></select>
+      </div>
+      <div>
+        <label for="age">Age range (optional)</label>
+        <select id="age"><option value="">Prefer not to say</option><option>18-25</option><option>26-35</option><option>36-50</option><option>51+</option></select>
+      </div>
+    </div>
+    <label class="check"><input type="checkbox" id="consent">
+      <span>I am 18 or older. I agree that Snashco LLC may use these recordings and the text I edit to train, test and run its Shona and Ndebele voice and speech models, including in paid products. My recordings will not be sold as recordings or published under my name. I can ask for them to be deleted by contacting Snashco.</span>
+    </label>
+    <p class="muted">Record somewhere quiet, about a hand's length from the phone, and speak the way you would to a patient on the phone.</p>
+    <button class="primary" id="start" disabled>Start recording</button>
+  </section>
+
+  <section id="studio" class="card hidden">
+    <div class="muted"><span id="pos"></span> · <span id="kept">0</span> kept</div>
+    <div class="bar"><div id="progress"></div></div>
+    <label for="text">Read this aloud. If it's not how you'd say it, fix the words first.</label>
+    <textarea id="text" spellcheck="false"></textarea>
+    <div class="en" id="en"></div>
+    <div class="level"><div id="level"></div></div>
+    <div class="row" style="margin-top:12px">
+      <button class="rec" id="rec">Record</button>
+      <button id="skip">Skip</button>
+    </div>
+    <audio id="playback" controls class="hidden"></audio>
+    <div class="row" style="margin-top:10px">
+      <button class="primary hidden" id="keep">Keep and next</button>
+      <button class="hidden" id="redo">Record again</button>
+    </div>
+    <div class="status" id="status"></div>
+  </section>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const state = { lines: [], i: 0, kept: 0, speaker: null, blob: null, recorder: null, stream: null, startedAt: 0 };
+const say = (msg, kind = "") => { const s = $("status"); s.textContent = msg; s.className = "status " + kind; };
+
+function speakerId() {
+  let id = localStorage.getItem("speakerId");
+  if (!id) { id = "spk_" + crypto.randomUUID().replace(/-/g, "").slice(0, 16); localStorage.setItem("speakerId", id); }
+  return id;
+}
+const ready = () => { $("start").disabled = !($("name").value.trim() && $("consent").checked); };
+["name", "consent"].forEach((id) => $(id).addEventListener("input", ready));
+$("consent").addEventListener("change", ready);
+
+$("start").onclick = async () => {
+  const lang = $("lang").value;
+  try {
+    state.stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: false, autoGainControl: true } });
+  } catch { say("Microphone blocked. Allow the microphone for this page and try again.", "bad"); $("setup").scrollIntoView(); return; }
+  state.lines = await (await fetch(`script/${lang}.json`)).json();
+  state.speaker = { id: speakerId(), name: $("name").value.trim(), lang, region: $("region").value.trim(), gender: $("gender").value, age: $("age").value, consent: new Date().toISOString(), consentText: $("consent").parentElement.textContent.trim() };
+  const done = new Set(JSON.parse(localStorage.getItem("done_" + lang) || "[]"));
+  state.kept = done.size;
+  state.i = Math.max(0, state.lines.findIndex((l) => !done.has(l.id)));
+  const r = await fetch("api/speaker", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(state.speaker) });
+  if (!r.ok) { say("Couldn't reach the server. Check your connection and try again.", "bad"); return; }
+  $("setup").classList.add("hidden"); $("studio").classList.remove("hidden");
+  meter(); show();
+};
+
+function show() {
+  const l = state.lines[state.i];
+  if (!l) { $("text").value = ""; $("en").textContent = ""; say("All sentences done. Thank you!", "ok"); ["rec", "skip"].forEach((b) => ($(b).disabled = true)); return; }
+  $("pos").textContent = `Sentence ${state.i + 1} of ${state.lines.length}`;
+  $("kept").textContent = state.kept;
+  $("progress").style.width = `${(100 * state.kept) / state.lines.length}%`;
+  $("text").value = l.text; $("en").textContent = l.en || "";
+  $("playback").classList.add("hidden"); $("keep").classList.add("hidden"); $("redo").classList.add("hidden");
+  $("rec").classList.remove("hidden"); $("rec").textContent = "Record"; say("");
+  state.blob = null;
+}
+
+function meter() {
+  const ctx = new AudioContext(), src = ctx.createMediaStreamSource(state.stream), an = ctx.createAnalyser();
+  an.fftSize = 512; src.connect(an);
+  const buf = new Uint8Array(an.fftSize);
+  (function tick() { an.getByteTimeDomainData(buf); let peak = 0; for (const v of buf) peak = Math.max(peak, Math.abs(v - 128)); $("level").style.width = Math.min(100, (peak / 128) * 160) + "%"; requestAnimationFrame(tick); })();
+}
+
+$("rec").onclick = () => {
+  if (state.recorder && state.recorder.state === "recording") { state.recorder.stop(); return; }
+  const type = ["audio/webm;codecs=opus", "audio/ogg;codecs=opus", "audio/mp4"].find((t) => MediaRecorder.isTypeSupported(t)) || "";
+  const chunks = [];
+  state.recorder = new MediaRecorder(state.stream, type ? { mimeType: type } : undefined);
+  state.recorder.ondataavailable = (e) => e.data.size && chunks.push(e.data);
+  state.recorder.onstop = () => {
+    const secs = (Date.now() - state.startedAt) / 1000;
+    state.blob = new Blob(chunks, { type: state.recorder.mimeType });
+    $("playback").src = URL.createObjectURL(state.blob);
+    $("playback").classList.remove("hidden"); $("keep").classList.remove("hidden"); $("redo").classList.remove("hidden");
+    $("rec").classList.add("hidden");
+    say(secs < 1.2 ? "That was very short. Listen back before keeping it." : "Listen back, then keep it or record again.", secs < 1.2 ? "warn" : "");
+  };
+  state.startedAt = Date.now();
+  state.recorder.start();
+  $("rec").textContent = "Stop"; say("Recording… read the sentence, then press Stop.", "warn");
+};
+$("redo").onclick = () => { show(); $("text").value = $("text").value; };
+$("skip").onclick = () => { state.i++; show(); };
+$("keep").onclick = async () => {
+  const l = state.lines[state.i];
+  const form = new FormData();
+  form.append("speakerId", state.speaker.id);
+  form.append("lang", state.speaker.lang);
+  form.append("lineId", l.id);
+  form.append("original", l.text);
+  form.append("text", $("text").value.trim());
+  form.append("seconds", String(((Date.now() - state.startedAt) / 1000).toFixed(1)));
+  form.append("audio", state.blob, l.id + (state.blob.type.includes("mp4") ? ".m4a" : state.blob.type.includes("ogg") ? ".ogg" : ".webm"));
+  $("keep").disabled = true; say("Saving…");
+  try {
+    const r = await fetch("api/clip", { method: "POST", body: form });
+    if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || r.status);
+    const done = new Set(JSON.parse(localStorage.getItem("done_" + state.speaker.lang) || "[]")); done.add(l.id);
+    localStorage.setItem("done_" + state.speaker.lang, JSON.stringify([...done]));
+    state.kept = done.size; state.i++; show();
+  } catch (e) { say("Not saved (" + e.message + "). Check your connection and press Keep again.", "bad"); }
+  finally { $("keep").disabled = false; }
+};
+</script>
+</body>
+</html>

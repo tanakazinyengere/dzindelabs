@@ -1,0 +1,17 @@
+{
+  "_note": "Clinic-hotline test lines. Each one targets sounds that generic voices get wrong. A native speaker should check the wording before these are used for anything beyond the listening test.",
+  "shona": [
+    { "id": "sn1", "text": "Mhoroi! Mauya kukiriniki. Ndingakubatsirai sei nhasi?", "en": "Hello! Welcome to the clinic. How can I help you today?", "sounds": "mh, nh, ts (batsirai)" },
+    { "id": "sn2", "text": "Svondo rinotevera, zvipatara zvose zvichavhurwa mangwanani.", "en": "Next week, all hospitals will open in the morning.", "sounds": "sv, zv (whistled), vh, ngw" },
+    { "id": "sn3", "text": "Munonzwa kurwadziwa kupi? Musoro, dumbu here kana pachipfuva?", "en": "Where do you feel pain? Head, stomach or chest?", "sounds": "nzw, dz, mb, pf" },
+    { "id": "sn4", "text": "Kana mava nefivha kwemazuva matatu, uyai kukiriniki nekukurumidza.", "en": "If you have had a fever for three days, come to the clinic quickly.", "sounds": "fiv-ha loanword, long word rhythm" },
+    { "id": "sn5", "text": "Ndapota, nwai mvura yakawanda uye zororai zvakanaka.", "en": "Please drink plenty of water and rest well.", "sounds": "nw, mv, zv" }
+  ],
+  "ndebele": [
+    { "id": "nd1", "text": "Salibonani! Wamukelekile emtholampilo. Ngingakunceda njani lamuhla?", "en": "Hello! Welcome to the clinic. How can I help you today?", "sounds": "c click (nceda), hl (lamuhla)" },
+    { "id": "nd2", "text": "Uxolo, ngicela ulinde kancinyane.", "en": "Sorry, please wait a little.", "sounds": "x click (uxolo), c click (ngicela), ny" },
+    { "id": "nd3", "text": "Uzwa ubuhlungu ngaphi? Ekhanda, esiswini kumbe esifubeni?", "en": "Where do you feel pain? Head, stomach or chest?", "sounds": "hl (ubuhlungu), kh, mb" },
+    { "id": "nd4", "text": "Nxa ulomkhuhlane okwensuku ezintathu, woza emtholampilo masinyane.", "en": "If you have had a fever for three days, come to the clinic quickly.", "sounds": "nx click, khuhl" },
+    { "id": "nd5", "text": "Udokotela uzagcina amaphepha akho. Dla ukudla okulempilo, unathe amanzi amanengi.", "en": "The doctor will keep your papers. Eat healthy food and drink plenty of water.", "sounds": "gc click, dl (dla, ukudla)" }
+  ]
+}
