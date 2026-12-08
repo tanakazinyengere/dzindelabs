@@ -7,6 +7,7 @@ import core from "../../agent-core.cjs";
 import audio from "../../audio.cjs";
 import CLINIC from "../../clinic.json";
 import guide from "./guide.json";
+import { page } from "./page.js";
 
 globalThis.Buffer ||= Buffer; // audio.cjs uses the Node Buffer global
 
@@ -55,7 +56,7 @@ export default {
     if (url.pathname === "/media" && request.headers.get("upgrade") === "websocket") {
       return env.CALL.get(env.CALL.newUniqueId()).fetch(request);
     }
-    if (url.pathname === "/") return new Response("Dzinde Labs clinic phone agent (ChiShona and Zimbabwean Ndebele). Call the demo number to talk to it.\n");
+    if (url.pathname === "/") return new Response(page(env), { headers: { "content-type": "text/html; charset=utf-8" } });
     return new Response("not found", { status: 404 });
   },
 };
