@@ -71,7 +71,13 @@
   </section>
 
   <section id="studio" class="card hidden">
-    <div class="muted"><span id="pos"></span> · <span id="kept">0</span> kept</div>
+    <div class="row" style="align-items:center">
+      <div class="muted"><span id="pos"></span> · <span id="kept">0</span> kept</div>
+      <div style="flex:0 1 170px">
+        <label for="switchLang" class="muted" style="margin:0 0 2px;font-weight:400">Language</label>
+        <select id="switchLang"><option value="shona">ChiShona</option><option value="ndebele">isiNdebele</option></select>
+      </div>
+    </div>
     <div class="bar"><div id="progress"></div></div>
     <label for="text">Read this aloud. If it's not how you'd say it, fix the words first.</label>
     <textarea id="text" spellcheck="false"></textarea>
@@ -103,20 +109,34 @@ const ready = () => { $("start").disabled = !($("name").value.trim() && $("conse
 ["name", "consent"].forEach((id) => $(id).addEventListener("input", ready));
 $("consent").addEventListener("change", ready);
 
+// Loads a language's script and resumes at the first sentence this speaker hasn't kept yet.
+async function useLanguage(lang) {
+  if (state.recorder && state.recorder.state === "recording") state.recorder.stop();
+  state.lines = await (await fetch(`script/${lang}.json`)).json();
+  state.speaker = { ...state.speaker, lang };
+  const r = await fetch("api/speaker", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(state.speaker) });
+  if (!r.ok) throw new Error("server");
+  const done = new Set(JSON.parse(localStorage.getItem("done_" + lang) || "[]"));
+  state.kept = done.size;
+  const next = state.lines.findIndex((l) => !done.has(l.id));
+  state.i = next < 0 ? state.lines.length : next;
+  $("switchLang").value = lang;
+  ["rec", "skip"].forEach((b) => ($(b).disabled = false));
+  show();
+}
+
 $("start").onclick = async () => {
-  const lang = $("lang").value;
   try {
     state.stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: false, autoGainControl: true } });
   } catch { say("Microphone blocked. Allow the microphone for this page and try again.", "bad"); $("setup").scrollIntoView(); return; }
-  state.lines = await (await fetch(`script/${lang}.json`)).json();
-  state.speaker = { id: speakerId(), name: $("name").value.trim(), lang, region: $("region").value.trim(), gender: $("gender").value, age: $("age").value, consent: new Date().toISOString(), consentText: $("consent").parentElement.textContent.trim() };
-  const done = new Set(JSON.parse(localStorage.getItem("done_" + lang) || "[]"));
-  state.kept = done.size;
-  state.i = Math.max(0, state.lines.findIndex((l) => !done.has(l.id)));
-  const r = await fetch("api/speaker", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(state.speaker) });
-  if (!r.ok) { say("Couldn't reach the server. Check your connection and try again.", "bad"); return; }
+  state.speaker = { id: speakerId(), name: $("name").value.trim(), region: $("region").value.trim(), gender: $("gender").value, age: $("age").value, consent: new Date().toISOString(), consentText: $("consent").parentElement.textContent.trim() };
+  try { await useLanguage($("lang").value); } catch { say("Couldn't reach the server. Check your connection and try again.", "bad"); return; }
   $("setup").classList.add("hidden"); $("studio").classList.remove("hidden");
-  meter(); show();
+  meter();
+};
+$("switchLang").onchange = async (e) => {
+  try { await useLanguage(e.target.value); say(e.target.value === "shona" ? "Switched to ChiShona." : "Switched to isiNdebele.", "ok"); }
+  catch { say("Couldn't switch language. Check your connection and try again.", "bad"); }
 };
 
 function show() {

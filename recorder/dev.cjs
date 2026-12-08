@@ -56,4 +56,4 @@ http.createServer((req, res) => {
     res.writeHead(200, { "content-type": TYPES[path.extname(file)] || "application/octet-stream" });
     res.end(fs.readFileSync(file));
   });
-}).listen(8790, "127.0.0.1", () => console.log("recorder on http://127.0.0.1:8790"));
+}).listen(Number(process.env.PORT || 8790), "127.0.0.1", () => console.log("recorder on http://127.0.0.1:" + (process.env.PORT || 8790)));

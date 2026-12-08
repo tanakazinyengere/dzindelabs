@@ -8,17 +8,17 @@ const { chromium } = createRequire("C:/Users/User/projects/squeakyp/package.json
 const REC = path.join(__dirname, "recordings");
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 (async () => {
-  const server = spawn("node", ["dev.cjs"], { cwd: __dirname, stdio: "ignore" });
+  const server = spawn("node", ["dev.cjs"], { cwd: __dirname, stdio: "ignore", env: { ...process.env, PORT: "8791" } });
   let browser, speakerId, ok = true;
   const check = (name, pass) => { ok = ok && pass; console.log(pass ? "ok  " : "FAIL", name); };
   try {
-    for (let i = 0; i < 20; i++) { try { if ((await fetch("http://127.0.0.1:8790/")).ok) break; } catch {} await sleep(300); }
+    for (let i = 0; i < 20; i++) { try { if ((await fetch("http://127.0.0.1:8791/")).ok) break; } catch {} await sleep(300); }
     browser = await chromium.launch({ channel: "chrome", headless: true, args: ["--use-fake-device-for-media-stream", "--use-fake-ui-for-media-stream"] });
     const ctx = await browser.newContext({ viewport: { width: 360, height: 760 }, permissions: ["microphone"] });
     const page = await ctx.newPage();
     const errors = [];
     page.on("pageerror", (e) => errors.push(e.message));
-    await page.goto("http://127.0.0.1:8790/");
+    await page.goto("http://127.0.0.1:8791/");
     check("start disabled before consent", await page.locator("#start").isDisabled());
     await page.fill("#name", "Test Reader");
     await page.selectOption("#lang", "shona");
@@ -34,9 +34,19 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
       await page.click("#keep");
       await page.waitForFunction((k) => document.getElementById("kept").textContent === String(k), n + 1);
     }
+    await page.selectOption("#switchLang", "ndebele");
+    await page.waitForFunction(() => document.getElementById("kept").textContent === "0");
+    const nd = await page.inputValue("#text");
+    check("switching language loads the Ndebele script", nd.length > 3 && nd !== first);
+    await page.click("#rec"); await sleep(1200); await page.click("#rec");
+    await page.waitForSelector("#keep:not(.hidden)"); await page.click("#keep");
+    await page.waitForFunction(() => document.getElementById("kept").textContent === "1");
+    await page.selectOption("#switchLang", "shona");
+    await page.waitForFunction(() => document.getElementById("kept").textContent === "2");
+    check("switching back resumes Shona where it stopped", (await page.inputValue("#text")) !== first);
     speakerId = await page.evaluate(() => localStorage.getItem("speakerId"));
     const clips = fs.readFileSync(path.join(REC, "clips.jsonl"), "utf8").trim().split("\n").map(JSON.parse).filter((c) => c.speakerId === speakerId);
-    check("two clips saved with audio", clips.length === 2 && clips.every((c) => fs.statSync(path.join(REC, c.file)).size > 1000));
+    check("three clips saved with audio (2 Shona, 1 Ndebele)", clips.length === 3 && clips.filter((c) => c.lang === "ndebele").length === 1 && clips.every((c) => fs.statSync(path.join(REC, c.file)).size > 1000));
     check("reader's edit kept alongside the original", clips[1].text === "Edited by the reader." && clips[1].original !== clips[1].text);
     check("consent recorded", fs.readFileSync(path.join(REC, "speakers.jsonl"), "utf8").includes(speakerId));
     const wide = await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth + 1);
