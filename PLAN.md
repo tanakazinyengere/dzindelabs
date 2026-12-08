@@ -1,6 +1,6 @@
-# Twilio Voice AI Hackathon: Shona + Ndebele clinic voice agent
+# Dzinde Labs: Shona + Ndebele voice agents (Twilio Voice AI Hackathon)
 
-Working folder name only. The project and repo name are still to be agreed with the owner.
+Project name **Dzinde Labs** (approved by the owner 8 Dec 2026). The folder name `twilio-voice-hackathon` is a working name; the public repo will be `dzinde-labs`.
 
 - **Track 1** (Voice AI Agent). Deadline 25 Jan 2027, 5 pm PT.
 - **Demo:** a clinic hotline that answers in Shona and Ndebele, in proper Zimbabwean accents.
@@ -34,17 +34,22 @@ About 1-2 hours of clean speech per voice is enough to fine-tune: roughly 600-1,
 - A dictionary of names, places and medicines, checked by native speakers.
 - A regression set of hard-sound sentences, rated by a native speaker after every training run.
 
-## 4. Fine-tuning (free GPU)
-- Start from the Open Bible VITS checkpoints, which already pronounce the sounds, then fine-tune on our clinic recordings to get a warm, conversational Zimbabwean accent instead of a Bible-reading style.
-- GPU: Kaggle (free T4, about 30 h a week) or Google Colab free. A fine-tune takes a few hours.
+## 4. Fine-tuning (free GPU, owner's own data)
+- Start from the Open Bible VITS checkpoints, which already pronounce the sounds, then fine-tune on the owner's and consented readers' recordings (`recorder/`) to get the Dzinde voice: warm, conversational, a proper Zimbabwean accent. Gemini's voice can't be trained or copied (Google's terms), so the stamp comes from our recordings.
+- `train/prepare.py` → `train/kaggle_run.py push --lang ndebele --data ndebele` uploads a private dataset and starts a private GPU notebook on Kaggle; `status`, then `pull` downloads the checkpoint and the test-line samples.
+- GPU: Kaggle (free T4, about 30 h a week; needs a phone-verified account and an API token in `~/.kaggle/access_token`). The PC has no GPU and too little memory to train.
 - VITS runs faster than real time on a normal CPU, so hosting stays free.
 - Licence note: a voice fine-tuned from the CC-BY-SA Open Bible checkpoint must stay CC-BY-SA if we ever publish the model file. We don't need to publish it: the business sells API access to the voice, and the hackathon only needs the code to be open source. Voices trained from scratch on our own recordings have no share-alike condition.
 - Automatic check: transcribe the synthetic audio back to text with a Shona or Ndebele recogniser and compare it to the script (intelligibility score), plus the native-speaker score.
 
-## 5. Phone agent
-- Twilio ConversationRelay only speaks with Google, Amazon or ElevenLabs voices, so it can't use our own voice. We use **Media Streams** instead (fully allowed in the hackathon): call audio goes to our server, which does speech → text → Gemini (clinic logic) → our voice → back to the caller.
-- Clinic logic covers greeting, language choice (Shona, Ndebele, English), symptom questions, opening hours, booking a visit, and red-flag symptoms that send the caller to emergency care. It doesn't diagnose.
-- Judges can dial the number or trigger an outbound call to themselves, which is also the interview mode.
+## 5. Phone agent (`agent/`, working)
+- **Now:** Twilio **Media Streams** → `agent/server.cjs` → Gemini real-time (Live) model `gemini-3.8-live`, voice Kore (the owner's pick from the listening test). One live session per call does listening, thinking and speaking, so replies come back in about a second, and callers can interrupt (barge-in clears Twilio's audio).
+- Tools: `book_appointment` (reads the details back, waits for a yes, gives a DZ reference), `clinic_info` (facts only from `clinic.json`), `urgent_care` (danger signs → 994 ambulance guidance, flagged), `end_call`.
+- Safety: never diagnoses or suggests medicine; never guesses gender titles; Zimbabwean Ndebele words over Zulu ones.
+- `node agent/test-call.cjs shona|ndebele` plays a recorded caller into the agent exactly as Twilio would, without spending Twilio credit. On 8 Dec both languages booked an appointment end to end. It also showed the real problem we are solving: "Ncube" was heard as "Nuse" (the click was lost).
+- **Next:** swap the speaking part to our own fine-tuned voice (Gemini answers in text, our voice speaks it), once the trained voice beats Gemini in the listening test. ConversationRelay can't use our own voice, which is why it is Media Streams.
+- Public URL for the call: a free Cloudflare tunnel or Worker; set the Twilio number's voice webhook to `https://<host>/voice` and `TWILIO_AUTH_TOKEN` so only Twilio can start calls.
+- Judges can dial the number. Outbound calls (interview mode) come later.
 
 ## 6. Twilio credit rules
 - Everything is tested in text first; phone calls only for final checks and the demo recording.
