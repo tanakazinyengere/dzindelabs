@@ -1,0 +1,9 @@
+{
+  "name": "the Dzinde Labs demo clinic",
+  "hours": "Monday to Friday 7:30 to 16:30, Saturday 8:00 to 12:00, closed Sundays and public holidays",
+  "location": "Demo address: 12 Main Street, next to the bus terminus",
+  "services": ["general consultations", "child immunisations", "antenatal visits", "HIV testing and ART refills", "blood pressure and diabetes checks", "family planning"],
+  "fees": "Consultation US$5. Immunisations, antenatal visits and HIV testing are free.",
+  "emergency": "For an emergency call 994 for an ambulance, or go straight to the nearest hospital. Do not wait for an appointment.",
+  "slots": ["08:00", "09:00", "10:00", "11:00", "14:00", "15:00"]
+}

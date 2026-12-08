@@ -1,0 +1,15 @@
+{
+  "name": "dzinde-labs-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dzinde Labs clinic phone agent: Twilio Media Streams bridged to a Gemini real-time voice, speaking Shona and Ndebele",
+  "main": "server.cjs",
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node test-call.cjs shona"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.23.1"
+  }
+}
